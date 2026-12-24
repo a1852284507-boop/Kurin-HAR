@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- 任务状态与检查栏 -->
+  <Kurin_WarlordChallenge_ArrivalHint>选中 {0} 并右键点击殖民地外的军阀即可出城接受比武（也可以婉拒）。她会在此等待 {1}。</Kurin_WarlordChallenge_ArrivalHint>
+  <Kurin_WarlordChallenge_StatusWaiting>等待 {0} 回应军阀的比武邀请（剩余 {1}）。</Kurin_WarlordChallenge_StatusWaiting>
+  <Kurin_WarlordChallenge_StatusWalkingOut>{0} 与 {1} 正在前往殖民地外准备比武。</Kurin_WarlordChallenge_StatusWalkingOut>
+  <Kurin_WarlordChallenge_StatusInDuel>{0} 正在殖民地外与军阀进行比武（约 {1} 后返回）。</Kurin_WarlordChallenge_StatusInDuel>
+  <Kurin_WarlordChallenge_StatusPendingJoin>{0} 希望能加入你的殖民地（剩余 {1} 决定）。</Kurin_WarlordChallenge_StatusPendingJoin>
+  <Kurin_WarlordChallenge_InspectWaiting>等待与 {0} 比武（{1} 后离开）</Kurin_WarlordChallenge_InspectWaiting>
+  <Kurin_WarlordChallenge_InspectWalkingOut>正在前往殖民地外与 {0} 比武</Kurin_WarlordChallenge_InspectWalkingOut>
+  <Kurin_WarlordChallenge_InspectPendingJoin>等待答复是否接纳她加入（剩余 {0}）</Kurin_WarlordChallenge_InspectPendingJoin>
+
+  <!-- 右键菜单 -->
+  <Kurin_WarlordChallenge_FloatAccept>与 {0} 出城比武（约 {1}）</Kurin_WarlordChallenge_FloatAccept>
+  <Kurin_WarlordChallenge_FloatOnlyChallenger>她只愿与 {0} 进行比武</Kurin_WarlordChallenge_FloatOnlyChallenger>
+  <Kurin_WarlordChallenge_FloatDecline>婉拒 {0} 的挑战</Kurin_WarlordChallenge_FloatDecline>
+
+  <!-- 提示与加入选项按钮 -->
+  <Kurin_WarlordChallenge_WalkingOutMessage>{0} 与 {1} 正一同离开殖民地前往比武。</Kurin_WarlordChallenge_WalkingOutMessage>
+  <Kurin_WarlordChallenge_DuelStartedMessage>{0} 已随 {1} 来到殖民地外进行短暂比武（约 {2} 后返回）。</Kurin_WarlordChallenge_DuelStartedMessage>
+  <Kurin_WarlordChallenge_JoinAcceptButton>接受她加入</Kurin_WarlordChallenge_JoinAcceptButton>
+  <Kurin_WarlordChallenge_JoinDeclineButton>婉拒</Kurin_WarlordChallenge_JoinDeclineButton>
+
+  <!-- 结局信封与消息 -->
+  <Kurin_WarlordChallenge_WalkoutAbortedLabel>比武取消</Kurin_WarlordChallenge_WalkoutAbortedLabel>
+  <Kurin_WarlordChallenge_WalkoutAbortedText>由于 {0} 与 {1} 未能顺利一同离开殖民地，这场比武被取消了。</Kurin_WarlordChallenge_WalkoutAbortedText>
+  <Kurin_WarlordChallenge_VictoryJoinLabel>比武获胜：军阀倾心</Kurin_WarlordChallenge_VictoryJoinLabel>
+  <Kurin_WarlordChallenge_VictoryJoinText>{0} 在这场短暂而堂堂正正的比武中击败了 {1}！尽管两人都受了些轻伤，但这位军阀显然被 {0} 的武艺...以及外表美貌深深折服了。与{2}的关系提高了 {3} 点。\n\n{1} 主动提出想要加入你的殖民地。</Kurin_WarlordChallenge_VictoryJoinText>
+
+  <Kurin_WarlordChallenge_VictoryLeaveLabel>比武获胜</Kurin_WarlordChallenge_VictoryLeaveLabel>
+  <Kurin_WarlordChallenge_VictoryLeaveText>{0} 在这场短暂而堂堂正正的比武中击败了 {1}！\n\n心满意足的 {1} 向 {0} 致意后，转身准备返回{2}的营地。\n\n{0}带着几处淤伤返回了殖民地。与{2}的关系提高了 {3} 点。</Kurin_WarlordChallenge_VictoryLeaveText>
+
+  <Kurin_WarlordChallenge_DefeatLabel>比武惜败</Kurin_WarlordChallenge_DefeatLabel>
+  <Kurin_WarlordChallenge_DefeatText>{0} 奋勇迎战，但 {1} 在这场较量中技高一筹。两人都带着几处淤伤返回了殖民地。\n\n不过 {1} 很欣赏这场切磋，和平地向你们致意后便准备离开。</Kurin_WarlordChallenge_DefeatText>
+
+  <Kurin_WarlordChallenge_JoinedMessage>{0} 已加入你的殖民地！</Kurin_WarlordChallenge_JoinedMessage>
+  <Kurin_WarlordChallenge_JoinDeclinedMessage>你婉拒了 {0} 的请求。她尊重你们的决定，转身返回 {1}。</Kurin_WarlordChallenge_JoinDeclinedMessage>
+
+  <Kurin_WarlordChallenge_DeclinedLabel>已婉拒挑战</Kurin_WarlordChallenge_DeclinedLabel>
+  <Kurin_WarlordChallenge_DeclinedText>你们婉拒了军阀向 {0} 发出的比武邀请。{1}的军阀虽有些遗憾，但还是体面地准备离开。</Kurin_WarlordChallenge_DeclinedText>
+
+  <Kurin_WarlordChallenge_TimeoutLabel>挑战超时</Kurin_WarlordChallenge_TimeoutLabel>
+  <Kurin_WarlordChallenge_TimeoutText>长时间没有得到回应，{0}的军阀失望地决定离开。</Kurin_WarlordChallenge_TimeoutText>
+
+  <Kurin_WarlordChallenge_JoinExpiredLabel>请求已撤回</Kurin_WarlordChallenge_JoinExpiredLabel>
+  <Kurin_WarlordChallenge_JoinExpiredText>由于迟迟没有得到殖民地的答复，{0} 撤回了加入请求，准备返回 {1}。</Kurin_WarlordChallenge_JoinExpiredText>
+
+  <Kurin_WarlordChallenge_ChallengerLostLabel>比武取消</Kurin_WarlordChallenge_ChallengerLostLabel>
+  <Kurin_WarlordChallenge_ChallengerLostText>听闻被点名的殖民者已不在殖民地，{0}的军阀取消了这场比武并准备离开。</Kurin_WarlordChallenge_ChallengerLostText>
+
+  <Kurin_WarlordChallenge_FailedLabel>比武被破坏</Kurin_WarlordChallenge_FailedLabel>
+  <Kurin_WarlordChallenge_FailedAttackedText>你的殖民地攻击或俘虏了来访的{0}军阀，这场名誉比武被迫终止。</Kurin_WarlordChallenge_FailedAttackedText>
+  <Kurin_WarlordChallenge_FailedKilledText>来访的{0}军阀在比武结束前身亡。</Kurin_WarlordChallenge_FailedKilledText>
+
+  <!-- 调试提示 -->
+  <Kurin_WarlordChallenge_DebugNeedBattleFoxes>未找到活跃的战争之狐派系，无法触发军阀的挑战。</Kurin_WarlordChallenge_DebugNeedBattleFoxes>
+  <Kurin_WarlordChallenge_DebugNeedNeutral>战争之狐当前处于敌对状态，请先将其关系调至中立（或非敌对）后再触发此任务。</Kurin_WarlordChallenge_DebugNeedNeutral>
+  <Kurin_WarlordChallenge_DebugNeedMap>未找到有效的玩家地表定居点地图。</Kurin_WarlordChallenge_DebugNeedMap>
+  <Kurin_WarlordChallenge_DebugFailed>无法启动军阀的挑战任务（请查看日志）。</Kurin_WarlordChallenge_DebugFailed>
+
+</LanguageData>

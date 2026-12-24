@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Kurin_SpecialDuty_ShuttleLabel>穿梭机</Kurin_SpecialDuty_ShuttleLabel>
+  <Kurin_SpecialDuty_DeliverBy>请在 {0} 内送达殖民者</Kurin_SpecialDuty_DeliverBy>
+  <Kurin_SpecialDuty_DeliverByTip>需在 {0} 前交付男性殖民者。</Kurin_SpecialDuty_DeliverByTip>
+  <Kurin_SpecialDuty_DeliverGizmoLabel>交付特别借调殖民者</Kurin_SpecialDuty_DeliverGizmoLabel>
+  <Kurin_SpecialDuty_DeliverGizmoDesc>将一名健康成年男性殖民者交由战争之狐借调 {0} 天以完成特别工作借调任务。</Kurin_SpecialDuty_DeliverGizmoDesc>
+  <Kurin_SpecialDuty_NoEligibleMale>远行队中没有符合条件的健康成年男性殖民者。</Kurin_SpecialDuty_NoEligibleMale>
+  <Kurin_SpecialDuty_NeedRemainingOwner>远行队中仍有随行动物或其他成员，需至少保留一名其他殖民者看管。</Kurin_SpecialDuty_NeedRemainingOwner>
+  <Kurin_SpecialDuty_DeliverConfirm>确认将 {0} 借调给 {1}，为期 {2} 天吗？\n\n任务完成后，{0} 将安全返回。</Kurin_SpecialDuty_DeliverConfirm>
+  <Kurin_SpecialDuty_DeliveredMessage>{0} 已交由 {1} 进行为期 {2} 天的特别工作。</Kurin_SpecialDuty_DeliveredMessage>
+  <Kurin_SpecialDuty_DebugNeedBattleFoxes>无法生成特别工作借调任务：战争之狐派系不存在或已被消灭。</Kurin_SpecialDuty_DebugNeedBattleFoxes>
+  <Kurin_SpecialDuty_DebugNoShuttle>无法生成皇权穿梭机版本：未加载包含穿梭机的 DLC。</Kurin_SpecialDuty_DebugNoShuttle>
+  <Kurin_SpecialDuty_DebugNoDeliverySite>无法生成非皇权版本：未找到友好的战争之狐据点或劫掠营地。</Kurin_SpecialDuty_DebugNoDeliverySite>
+
+</LanguageData>

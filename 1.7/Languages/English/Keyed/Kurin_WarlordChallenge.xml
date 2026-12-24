@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Quest status & inspect strings -->
+  <Kurin_WarlordChallenge_ArrivalHint>Select {0} and right-click the warlord outside your colony to accept the challenge (or decline). She will wait for {1}.</Kurin_WarlordChallenge_ArrivalHint>
+  <Kurin_WarlordChallenge_StatusWaiting>Waiting for {0} to respond to the duel challenge ({1} remaining).</Kurin_WarlordChallenge_StatusWaiting>
+  <Kurin_WarlordChallenge_StatusWalkingOut>{0} and {1} are walking out of the colony to duel.</Kurin_WarlordChallenge_StatusWalkingOut>
+  <Kurin_WarlordChallenge_StatusInDuel>{0} is currently outside the colony dueling the warlord ({1} remaining).</Kurin_WarlordChallenge_StatusInDuel>
+  <Kurin_WarlordChallenge_StatusPendingJoin>{0} wishes to join your colony ({1} remaining to decide).</Kurin_WarlordChallenge_StatusPendingJoin>
+  <Kurin_WarlordChallenge_InspectWaiting>Waiting to duel {0} (leaves in {1})</Kurin_WarlordChallenge_InspectWaiting>
+  <Kurin_WarlordChallenge_InspectWalkingOut>Heading outside to duel {0}</Kurin_WarlordChallenge_InspectWalkingOut>
+  <Kurin_WarlordChallenge_InspectPendingJoin>Awaiting your answer to join ({0} left)</Kurin_WarlordChallenge_InspectPendingJoin>
+
+  <!-- Right-click float menu -->
+  <Kurin_WarlordChallenge_FloatAccept>Step outside to duel {0} (~{1})</Kurin_WarlordChallenge_FloatAccept>
+  <Kurin_WarlordChallenge_FloatOnlyChallenger>She will only duel {0}</Kurin_WarlordChallenge_FloatOnlyChallenger>
+  <Kurin_WarlordChallenge_FloatDecline>Decline {0}'s challenge</Kurin_WarlordChallenge_FloatDecline>
+
+  <!-- Duel start & join choice buttons -->
+  <Kurin_WarlordChallenge_WalkingOutMessage>{0} and {1} are heading outside the colony for a short duel.</Kurin_WarlordChallenge_WalkingOutMessage>
+  <Kurin_WarlordChallenge_DuelStartedMessage>{0} has stepped outside the colony with {1} for a short duel (returns in about {2}).</Kurin_WarlordChallenge_DuelStartedMessage>
+  <Kurin_WarlordChallenge_JoinAcceptButton>Accept her</Kurin_WarlordChallenge_JoinAcceptButton>
+  <Kurin_WarlordChallenge_JoinDeclineButton>Decline politely</Kurin_WarlordChallenge_JoinDeclineButton>
+
+  <!-- Outcome letters & messages -->
+  <Kurin_WarlordChallenge_WalkoutAbortedLabel>Duel cancelled</Kurin_WarlordChallenge_WalkoutAbortedLabel>
+  <Kurin_WarlordChallenge_WalkoutAbortedText>The duel could not begin because {0} and {1} were unable to leave the colony together.</Kurin_WarlordChallenge_WalkoutAbortedText>
+  <Kurin_WarlordChallenge_VictoryJoinLabel>Challenge won: Warlord impressed</Kurin_WarlordChallenge_VictoryJoinLabel>
+  <Kurin_WarlordChallenge_VictoryJoinText>{0} has defeated {1} in a brief, honorable duel! Though both suffered minor injuries, the warlord seems thoroughly impressed by {0}'s martial skill... and handsome looks. Goodwill with {2} increased by {3}.\n\n{1} has offered to join your colony.</Kurin_WarlordChallenge_VictoryJoinText>
+
+  <Kurin_WarlordChallenge_VictoryLeaveLabel>Challenge won</Kurin_WarlordChallenge_VictoryLeaveLabel>
+  <Kurin_WarlordChallenge_VictoryLeaveText>{0} has defeated {1} in a brief, honorable duel!\n\nSatisfied with the bout, {1} salutes {0} and heads back to {2}'s camp.\n\n{0} has returned to the colony with a few bruises. Goodwill with {2} increased by {3}.</Kurin_WarlordChallenge_VictoryLeaveText>
+
+  <Kurin_WarlordChallenge_DefeatLabel>Challenge lost</Kurin_WarlordChallenge_DefeatLabel>
+  <Kurin_WarlordChallenge_DefeatText>{0} fought bravely, but {1} proved the stronger fighter in the duel. Both returned with minor bruises.\n\nPleased with the sparring match, {1} respects your colony's warrior and prepares to depart peacefully.</Kurin_WarlordChallenge_DefeatText>
+
+  <Kurin_WarlordChallenge_JoinedMessage>{0} has joined your colony!</Kurin_WarlordChallenge_JoinedMessage>
+  <Kurin_WarlordChallenge_JoinDeclinedMessage>You politely declined {0}'s offer. She respects your decision and returns to {1}.</Kurin_WarlordChallenge_JoinDeclinedMessage>
+
+  <Kurin_WarlordChallenge_DeclinedLabel>Challenge declined</Kurin_WarlordChallenge_DeclinedLabel>
+  <Kurin_WarlordChallenge_DeclinedText>You declined the warlord's invitation to duel {0}. Disappointed but respectful, the {1} warlord is leaving the area.</Kurin_WarlordChallenge_DeclinedText>
+
+  <Kurin_WarlordChallenge_TimeoutLabel>Challenge expired</Kurin_WarlordChallenge_TimeoutLabel>
+  <Kurin_WarlordChallenge_TimeoutText>Having waited too long without a response, the {0} warlord has decided to leave.</Kurin_WarlordChallenge_TimeoutText>
+
+  <Kurin_WarlordChallenge_JoinExpiredLabel>Offer withdrawn</Kurin_WarlordChallenge_JoinExpiredLabel>
+  <Kurin_WarlordChallenge_JoinExpiredText>With no answer from your colony, {0} has withdrawn her offer and is returning to {1}.</Kurin_WarlordChallenge_JoinExpiredText>
+
+  <Kurin_WarlordChallenge_ChallengerLostLabel>Duel called off</Kurin_WarlordChallenge_ChallengerLostLabel>
+  <Kurin_WarlordChallenge_ChallengerLostText>Hearing that the challenged colonist is no longer in the colony, the {0} warlord has called off the duel and is leaving.</Kurin_WarlordChallenge_ChallengerLostText>
+
+  <Kurin_WarlordChallenge_FailedLabel>Challenge ruined</Kurin_WarlordChallenge_FailedLabel>
+  <Kurin_WarlordChallenge_FailedAttackedText>Your colony attacked or captured the visiting {0} warlord, ruining the honorable duel.</Kurin_WarlordChallenge_FailedAttackedText>
+  <Kurin_WarlordChallenge_FailedKilledText>The visiting {0} warlord was killed before the challenge could conclude.</Kurin_WarlordChallenge_FailedKilledText>
+
+  <!-- Debug messages -->
+  <Kurin_WarlordChallenge_DebugNeedBattleFoxes>No active Battle Foxes faction found to start The Warlord's Challenge.</Kurin_WarlordChallenge_DebugNeedBattleFoxes>
+  <Kurin_WarlordChallenge_DebugNeedNeutral>Battle Foxes are currently hostile. Set them to Neutral (or non-hostile) before triggering this quest.</Kurin_WarlordChallenge_DebugNeedNeutral>
+  <Kurin_WarlordChallenge_DebugNeedMap>No valid player surface home map found.</Kurin_WarlordChallenge_DebugNeedMap>
+  <Kurin_WarlordChallenge_DebugFailed>Failed to start The Warlord's Challenge (check log for details).</Kurin_WarlordChallenge_DebugFailed>
+
+</LanguageData>

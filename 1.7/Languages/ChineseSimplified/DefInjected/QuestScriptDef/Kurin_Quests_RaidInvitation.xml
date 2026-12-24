@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <!-- EN: questName->Raid Invitation -->
+  <Kurin_Quest_RaidInvitation.questNameRules.rulesStrings>
+    <li>questName-&gt;劫掠邀请</li>
+  </Kurin_Quest_RaidInvitation.questNameRules.rulesStrings>
+
+  <!-- EN: questDescription->The warlords of the [battleFoxes_name] are planning to raid a caravan belonging to [targetFaction_name], and they want to split the spoils if you aid them.\n\nIf you join the raid and successfully attack the target, you are allowed to take a portion of the spoils.(Colonists who value raiding will approve.) -->
+  <Kurin_Quest_RaidInvitation.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;[battleFoxes_name]的军阀们发来了通讯，她们正打算对[targetFaction_name]的商队发起一场劫掠，于是打算询问你是否愿意加入。\n\n如果你愿意加入这场劫掠的话，将可以带走一部分战利品，并提高好感。\n\n（对掠袭有需求的殖民者将感到满意。）</li>
+  </Kurin_Quest_RaidInvitation.questDescriptionRules.rulesStrings>
+
+</LanguageData>

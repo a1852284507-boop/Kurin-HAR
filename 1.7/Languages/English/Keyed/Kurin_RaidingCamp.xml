@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!--AI translation,might need to clarify-->
+  <Kurin_RaidingCamp_BuiltLabel>Raiding camp completed</Kurin_RaidingCamp_BuiltLabel>
+  <!--AI translation,might need to clarify-->
+  <Kurin_RaidingCamp_BuiltText>The {0} have finished building their raiding camp (Lv. {1}) near your colony. They will deliver a share of their spoils roughly every {2} days.</Kurin_RaidingCamp_BuiltText>
+
+  <!--AI translation,might need to clarify-->
+  <Kurin_RaidingCamp_HostileCancelLabel>Raiding camp abandoned</Kurin_RaidingCamp_HostileCancelLabel>
+  <!--AI translation,might need to clarify-->
+  <Kurin_RaidingCamp_HostileCancelText>Because the {0} have become hostile to you, they abandoned the raiding camp under construction near your colony.</Kurin_RaidingCamp_HostileCancelText>
+
+  <!--AI translation,might need to clarify-->
+  <Kurin_RaidingCamp_RelocateStartedLabel>Raiding camp relocating</Kurin_RaidingCamp_RelocateStartedLabel>
+  <!--AI translation,might need to clarify-->
+  <Kurin_RaidingCamp_RelocateStartedText>The {0} have begun relocating their raiding camp (Lv. {1}) closer to your colony. It will be operational again in {2} days.</Kurin_RaidingCamp_RelocateStartedText>
+
+  <!--AI translation,might need to clarify-->
+  <Kurin_RaidingCamp_RelocateDoneLabel>Raiding camp relocated</Kurin_RaidingCamp_RelocateDoneLabel>
+  <!--AI translation,might need to clarify-->
+  <Kurin_RaidingCamp_RelocateDoneText>The {0} have finished relocating their raiding camp (Lv. {1}) near your colony. Tribute deliveries will resume roughly every {2} days.</Kurin_RaidingCamp_RelocateDoneText>
+
+  <!--AI translation,might need to clarify-->
+  <Kurin_RaidingCamp_TributeLabel>Raiding camp tribute</Kurin_RaidingCamp_TributeLabel>
+  <!--AI translation,might need to clarify-->
+  <Kurin_RaidingCamp_TributeText>Raiders from the {0}' raiding camp (Lv. {1}) have successfully ambushed a {2} caravan belonging to {3}.\n\nAs agreed, they dropped your share of the spoils (worth approximately {4} silver) via drop pods near your colony.</Kurin_RaidingCamp_TributeText>
+
+  <!--AI translation,might need to clarify-->
+  <Kurin_RaidingCamp_InspectConstructing>Status: Under construction (Lv. 1 in {0})</Kurin_RaidingCamp_InspectConstructing>
+  <!--AI translation,might need to clarify-->
+  <Kurin_RaidingCamp_InspectRelocating>Status: Relocating (Lv. {0}, ready in {1})</Kurin_RaidingCamp_InspectRelocating>
+  <!--AI translation,might need to clarify-->
+  <Kurin_RaidingCamp_InspectLevel>Outpost level: {0}</Kurin_RaidingCamp_InspectLevel>
+  <!--AI translation,might need to clarify-->
+  <Kurin_RaidingCamp_InspectPausedHostile>Status: Suspended (hostile faction)</Kurin_RaidingCamp_InspectPausedHostile>
+  <!--AI translation,might need to clarify-->
+  <Kurin_RaidingCamp_InspectOutOfRange>Out of range ({0}/{1} tiles) — awaiting relocation</Kurin_RaidingCamp_InspectOutOfRange>
+  <!--AI translation,might need to clarify-->
+  <Kurin_RaidingCamp_InspectNextTribute>Next raid tribute in: {0}</Kurin_RaidingCamp_InspectNextTribute>
+
+  <!--AI translation,might need to clarify-->
+  <Kurin_ModSettings_Category>Kurin HAR Edition</Kurin_ModSettings_Category>
+  <!--AI translation,might need to clarify-->
+  <Kurin_ModSettings_RaidingCampHeader>Raiding Camp Target Settings</Kurin_ModSettings_RaidingCampHeader>
+  <!--AI translation,might need to clarify-->
+  <Kurin_ModSettings_AllowNonVanilla>Allow raiding non-vanilla factions</Kurin_ModSettings_AllowNonVanilla>
+  <!--AI translation,might need to clarify-->
+  <Kurin_ModSettings_AllowNonVanillaDesc>When enabled, the Battle Foxes' raiding camp may target modded factions in addition to vanilla factions. Vanilla Outlanders, Tribals, and the Empire share a 50% priority chance by default (XML-configurable).</Kurin_ModSettings_AllowNonVanillaDesc>
+  <!--AI translation,might need to clarify-->
+  <Kurin_ModSettings_AllowPlayerFriendly>Allow raiding player-friendly factions</Kurin_ModSettings_AllowPlayerFriendly>
+  <!--AI translation,might need to clarify-->
+  <Kurin_ModSettings_AllowPlayerFriendlyDesc>When enabled, the Battle Foxes' raiding camp may target factions that are neutral or allied with the player.</Kurin_ModSettings_AllowPlayerFriendlyDesc>
+
+  <!--AI translation,might need to clarify-->
+  <Kurin_RaidingCamp_ReqStuffCount>{0}x {1}</Kurin_RaidingCamp_ReqStuffCount>
+  <!--AI translation,might need to clarify-->
+  <Kurin_RaidingCamp_ReqFoodNutrition>{0} nutrition of food</Kurin_RaidingCamp_ReqFoodNutrition>
+  <!--AI translation,might need to clarify-->
+  <Kurin_RaidingCamp_ReqWeaponValue>weapons worth {0} silver</Kurin_RaidingCamp_ReqWeaponValue>
+
+  <!--AI translation,might need to clarify-->
+  <Kurin_RaidingCamp_DeliverUpgrade>Deliver upgrade supplies: {0}</Kurin_RaidingCamp_DeliverUpgrade>
+  <!--AI translation,might need to clarify-->
+  <Kurin_RaidingCamp_DeliverUpgradeDesc>Deliver the supplies required for {0}: {1}. Consumes lower-value caravan inventory items first and never takes equipped weapons.</Kurin_RaidingCamp_DeliverUpgradeDesc>
+  <!--AI translation,might need to clarify-->
+  <Kurin_RaidingCamp_DeliverInsufficient>Insufficient supplies: {0}</Kurin_RaidingCamp_DeliverInsufficient>
+  <!--AI translation,might need to clarify-->
+  <Kurin_RaidingCamp_DeliverUpgradeConfirm>Deliver the following items to complete {0}?\n\n{1}</Kurin_RaidingCamp_DeliverUpgradeConfirm>
+
+  <!--AI translation,might need to clarify-->
+  <Kurin_RaidingCamp_UpgradeDoneLabel>Camp upgrade completed: {0}</Kurin_RaidingCamp_UpgradeDoneLabel>
+  <!--AI translation,might need to clarify-->
+  <Kurin_RaidingCamp_UpgradeDoneText>The {0}' raiding camp has completed {1}.\n\nEffect: {2}.</Kurin_RaidingCamp_UpgradeDoneText>
+  <!--AI translation,might need to clarify-->
+  <Kurin_RaidingCamp_LevelUpLabel>Raiding camp reached Lv. {0}</Kurin_RaidingCamp_LevelUpLabel>
+  <!--AI translation,might need to clarify-->
+  <Kurin_RaidingCamp_LevelUpText>The {0}' raiding camp has completed {1} ({2}), finishing all level {3} facilities!\n\nThe outpost has been promoted to level {4}, unlocking new upgrade projects.</Kurin_RaidingCamp_LevelUpText>
+
+  <!--AI translation,might need to clarify-->
+  <Kurin_RaidingCamp_InspectUpgradesDone>Completed upgrades: {0}</Kurin_RaidingCamp_InspectUpgradesDone>
+  <!--AI translation,might need to clarify-->
+  <Kurin_RaidingCamp_InspectActiveUpgrade>Active upgrade request: {0} (needs: {1})</Kurin_RaidingCamp_InspectActiveUpgrade>
+
+  <!--AI translation,might need to clarify-->
+  <Kurin_RaidingCamp_ViewUpgrades>View completed upgrades</Kurin_RaidingCamp_ViewUpgrades>
+  <!--AI translation,might need to clarify-->
+  <Kurin_RaidingCamp_ViewUpgradesDesc>View all completed upgrade projects for this raiding camp and their effects.</Kurin_RaidingCamp_ViewUpgradesDesc>
+  <!--AI translation,might need to clarify-->
+  <Kurin_RaidingCamp_ViewUpgradesTitle>{0} - Completed Upgrades (Lv. {1})</Kurin_RaidingCamp_ViewUpgradesTitle>
+  <!--AI translation,might need to clarify-->
+  <Kurin_RaidingCamp_ViewUpgradesHeader>Completed upgrades ({0}):</Kurin_RaidingCamp_ViewUpgradesHeader>
+  <!--AI translation,might need to clarify-->
+  <Kurin_RaidingCamp_ViewUpgradesEntry>{0}: {1}</Kurin_RaidingCamp_ViewUpgradesEntry>
+  <!--AI translation,might need to clarify-->
+  <Kurin_RaidingCamp_ViewUpgradesEmpty>No camp upgrade projects have been completed yet.</Kurin_RaidingCamp_ViewUpgradesEmpty>
+
+  <!--AI translation,might need to clarify-->
+  <Kurin_RaidingCamp_CommsMortar>Request mortar support</Kurin_RaidingCamp_CommsMortar>
+  <!--AI translation,might need to clarify-->
+  <Kurin_RaidingCamp_CommsMortarCost>Request mortar support (costs {0} goodwill)</Kurin_RaidingCamp_CommsMortarCost>
+  <!--AI translation,might need to clarify-->
+  <Kurin_RaidingCamp_CommsMortarNoThreat>No active hostile threats on this map</Kurin_RaidingCamp_CommsMortarNoThreat>
+  <!--AI translation,might need to clarify-->
+  <Kurin_RaidingCamp_CommsMortarLowGoodwill>Requires at least {0} goodwill</Kurin_RaidingCamp_CommsMortarLowGoodwill>
+  <!--AI translation,might need to clarify-->
+  <Kurin_RaidingCamp_MortarIncoming>The {0}' mortar emplacement has automatically locked onto hostile targets. Support shells incoming!</Kurin_RaidingCamp_MortarIncoming>
+
+  <!--AI translation,might need to clarify-->
+  <Kurin_RaidingCamp_CommsHireMercenary>Hire a Battle Fox</Kurin_RaidingCamp_CommsHireMercenary>
+  <!--AI translation,might need to clarify-->
+  <Kurin_RaidingCamp_CommsHireDesc>Which fighter would you like to hire from the {0}' raiding camp? Once paid, she will arrive immediately via drop pod and permanently join your colony.</Kurin_RaidingCamp_CommsHireDesc>
+  <!--AI translation,might need to clarify-->
+  <Kurin_RaidingCamp_CommsHireEntry>{0} ({1} silver)</Kurin_RaidingCamp_CommsHireEntry>
+  <!--AI translation,might need to clarify-->
+  <Kurin_RaidingCamp_CommsHireConfirm>The {0} accepted your contract. A {1} ({2} silver) is dropping in immediately to join your colony!</Kurin_RaidingCamp_CommsHireConfirm>
+  <!--AI translation,might need to clarify-->
+  <Kurin_RaidingCamp_MercenaryHiredLabel>Mercenary joined</Kurin_RaidingCamp_MercenaryHiredLabel>
+  <!--AI translation,might need to clarify-->
+  <Kurin_RaidingCamp_MercenaryHiredText>You paid {2} silver to hire a {1} from the {0}. She has permanently joined your colony and is dropping in immediately.</Kurin_RaidingCamp_MercenaryHiredText>
+
+</LanguageData>

@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!--
+    ========================================================================
+    A Special Duty (Battle Foxes Pawn Lend)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    Naturally offered when the player is allied with Battle Foxes
+    (Kurin_Faction_Hostile, goodwill > 75). Reuses vanilla PawnLend logic
+    (QuestPart_LendColonistsToFaction) and QuestGen_Rewards.
+    - When Royalty is active: sends a shuttle (male healthy adult only).
+    - Without Royalty: requires caravan delivery to any friendly Battle
+      Foxes settlement or raiding camp within 8 days.
+    ========================================================================
+  -->
+
+  <QuestScriptDef>
+    <defName>Kurin_Quest_SpecialDuty</defName>
+    <rootSelectionWeight>0.6</rootSelectionWeight>
+    <minRefireDays>15</minRefireDays>
+    <expireDaysRange>4~8</expireDaysRange>
+    <autoAccept>false</autoAccept>
+    <layerWhitelist>
+      <li>Surface</li>
+    </layerWhitelist>
+
+    <questNameRules>
+      <rulesStrings>
+        <li>questName->A Special Duty</li>
+      </rulesStrings>
+    </questNameRules>
+
+    <questDescriptionRules>
+      <rulesStrings>
+        <li>questDescription->A [battleFoxes_name] warlord has contacted you, and she is quite vague about the details. She says she wants to borrow a male colonist from your colony, one who is “strong, fit, and tireless”, for a special “task” that lasts [lendForTicks_duration].\n\nShe promises the colonist will come to no harm.\n\n[deliveryMethod]</li>
+        <li>deliveryMethod(useShuttle==true)->She will send a shuttle to pick up the colonist.</li>
+        <li>deliveryMethod(useShuttle==false)->Bring the colonist to the nearest [battleFoxes_name] settlement or raiding outpost to complete the task.</li>
+      </rulesStrings>
+    </questDescriptionRules>
+
+    <root Class="Kurin.QuestNode_Root_SpecialDuty" />
+  </QuestScriptDef>
+
+  <ThoughtDef>
+    <defName>Kurin_SpecialDuty_PleasurableMemory</defName>
+    <durationDays>3</durationDays>
+    <stackLimit>1</stackLimit>
+    <stages>
+      <li>
+        <!--AI translation,might need to clarify-->
+        <label>pleasurable memory</label>
+        <!--AI translation,might need to clarify-->
+        <description>Surrounded by Kurin, the only thing I could think about was what position to spend the next several days in...\nEven though they drained me nearly dry, it felt incredible.</description>
+        <baseMoodEffect>25</baseMoodEffect>
+      </li>
+    </stages>
+  </ThoughtDef>
+
+  <HediffDef>
+    <defName>Kurin_SpecialDuty_Exhausted</defName>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>true</isBad>
+    <makesSickThought>false</makesSickThought>
+    <!--AI translation,might need to clarify-->
+    <label>exhausted</label>
+    <!--AI translation,might need to clarify-->
+    <description>Severe fatigue from prolonged strenuous labor... It will take quite some time to recover.</description>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>90000</disappearsAfterTicks>
+        <showRemainingTime>true</showRemainingTime>
+      </li>
+      <li Class="HediffCompProperties_DisappearsOnDeath" />
+    </comps>
+    <stages>
+      <li>
+        <capMods>
+          <li>
+            <capacity>Consciousness</capacity>
+            <postFactor>0.8</postFactor>
+          </li>
+        </capMods>
+        <statFactors>
+          <MoveSpeed>0.7</MoveSpeed>
+          <WorkSpeedGlobal>0.7</WorkSpeedGlobal>
+        </statFactors>
+      </li>
+    </stages>
+  </HediffDef>
+
+</Defs>

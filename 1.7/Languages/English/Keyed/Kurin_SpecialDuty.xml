@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <!--AI translation,might need to clarify-->
+  <Kurin_SpecialDuty_ShuttleLabel>shuttle</Kurin_SpecialDuty_ShuttleLabel>
+  <!--AI translation,might need to clarify-->
+  <Kurin_SpecialDuty_DeliverBy>Deliver colonist within {0}</Kurin_SpecialDuty_DeliverBy>
+  <!--AI translation,might need to clarify-->
+  <Kurin_SpecialDuty_DeliverByTip>Deliver the male colonist before {0}.</Kurin_SpecialDuty_DeliverByTip>
+  <!--AI translation,might need to clarify-->
+  <Kurin_SpecialDuty_DeliverGizmoLabel>Deliver colonist (Special Duty)</Kurin_SpecialDuty_DeliverGizmoLabel>
+  <!--AI translation,might need to clarify-->
+  <Kurin_SpecialDuty_DeliverGizmoDesc>Hand over a healthy adult male colonist to the Battle Foxes for {0} days to complete the special duty quest.</Kurin_SpecialDuty_DeliverGizmoDesc>
+  <!--AI translation,might need to clarify-->
+  <Kurin_SpecialDuty_NoEligibleMale>No eligible healthy adult male colonist in caravan.</Kurin_SpecialDuty_NoEligibleMale>
+  <!--AI translation,might need to clarify-->
+  <Kurin_SpecialDuty_NeedRemainingOwner>Cannot hand over the last caravan owner while animals or other pawns remain in the caravan.</Kurin_SpecialDuty_NeedRemainingOwner>
+  <!--AI translation,might need to clarify-->
+  <Kurin_SpecialDuty_DeliverConfirm>Hand over {0} to {1} for {2} days?\n\n{0} will safely return once the task is complete.</Kurin_SpecialDuty_DeliverConfirm>
+  <!--AI translation,might need to clarify-->
+  <Kurin_SpecialDuty_DeliveredMessage>{0} has been handed over to {1} for {2} days.</Kurin_SpecialDuty_DeliveredMessage>
+  <!--AI translation,might need to clarify-->
+  <Kurin_SpecialDuty_DebugNeedBattleFoxes>Cannot generate Special Duty quest: Battle Foxes faction is missing or defeated.</Kurin_SpecialDuty_DebugNeedBattleFoxes>
+  <!--AI translation,might need to clarify-->
+  <Kurin_SpecialDuty_DebugNoShuttle>Cannot generate Royalty shuttle variant: Royalty or Ideology shuttle def is not loaded.</Kurin_SpecialDuty_DebugNoShuttle>
+  <!--AI translation,might need to clarify-->
+  <Kurin_SpecialDuty_DebugNoDeliverySite>Cannot generate non-Royalty variant: no friendly Battle Foxes settlement or raiding camp found.</Kurin_SpecialDuty_DebugNoDeliverySite>
+
+</LanguageData>

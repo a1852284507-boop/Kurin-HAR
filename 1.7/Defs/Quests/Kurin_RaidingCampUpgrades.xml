@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!--
+    ========================================================================
+    Battle Foxes Raiding Camp Upgrade Projects
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    Lv.1 -> Lv.2 (requiredLevel = 1): 6 projects
+    Lv.2 -> Lv.3 (requiredLevel = 2): 6 projects
+    Completing all projects of the current tier promotes the camp automatically.
+    ========================================================================
+  -->
+
+  <!-- ==================== Level 1 -> Level 2 ==================== -->
+
+  <!--AI translation,might need to clarify-->
+  <Kurin.RaidingCampUpgradeDef>
+    <defName>Kurin_CampUpgrade_MiniTurrets</defName>
+    <label>mini-turrets</label>
+    <effectDescription>mini-turrets will appear during camp defense quests</effectDescription>
+    <requiredLevel>1</requiredLevel>
+    <thingRequirements>
+      <li>
+        <thingDef>ComponentIndustrial</thingDef>
+        <count>6</count>
+      </li>
+      <li>
+        <thingDef>Steel</thingDef>
+        <count>250</count>
+      </li>
+    </thingRequirements>
+    <unlockMiniTurrets>true</unlockMiniTurrets>
+  </Kurin.RaidingCampUpgradeDef>
+
+  <!--AI translation,might need to clarify-->
+  <Kurin.RaidingCampUpgradeDef>
+    <defName>Kurin_CampUpgrade_Sandbags</defName>
+    <label>sandbags</label>
+    <effectDescription>sandbags will appear during camp defense quests</effectDescription>
+    <requiredLevel>1</requiredLevel>
+    <stuffCategoryRequirements>
+      <li>
+        <stuffCategory>Fabric</stuffCategory>
+        <count>200</count>
+      </li>
+    </stuffCategoryRequirements>
+    <unlockSandbags>true</unlockSandbags>
+  </Kurin.RaidingCampUpgradeDef>
+
+  <!--AI translation,might need to clarify-->
+  <Kurin.RaidingCampUpgradeDef>
+    <defName>Kurin_CampUpgrade_Logistics1</defName>
+    <label>logistics supplies</label>
+    <effectDescription>camp defense quests will field 50% more defenders</effectDescription>
+    <requiredLevel>1</requiredLevel>
+    <nutritionRequired>50</nutritionRequired>
+    <defensePersonnelBonus>0.5</defensePersonnelBonus>
+  </Kurin.RaidingCampUpgradeDef>
+
+  <!--AI translation,might need to clarify-->
+  <Kurin.RaidingCampUpgradeDef>
+    <defName>Kurin_CampUpgrade_Infrastructure</defName>
+    <label>infrastructure</label>
+    <effectDescription>the camp's trade stock increases by 30% and raid tribute output increases by 10%</effectDescription>
+    <requiredLevel>1</requiredLevel>
+    <thingRequirements>
+      <li>
+        <thingDef>WoodLog</thingDef>
+        <count>400</count>
+      </li>
+      <li>
+        <thingDef>Steel</thingDef>
+        <count>200</count>
+      </li>
+    </thingRequirements>
+    <traderStockBonus>0.3</traderStockBonus>
+    <tributeValueBonus>0.1</tributeValueBonus>
+  </Kurin.RaidingCampUpgradeDef>
+
+  <!--AI translation,might need to clarify-->
+  <Kurin.RaidingCampUpgradeDef>
+    <defName>Kurin_CampUpgrade_Weapons1</defName>
+    <label>weapon upgrades</label>
+    <effectDescription>camp defender weaponry and raid tribute output increase by 10%</effectDescription>
+    <requiredLevel>1</requiredLevel>
+    <weaponMarketValueRequired>3000</weaponMarketValueRequired>
+    <defenseWeaponBonus>0.1</defenseWeaponBonus>
+    <tributeValueBonus>0.1</tributeValueBonus>
+  </Kurin.RaidingCampUpgradeDef>
+
+  <!--AI translation,might need to clarify-->
+  <Kurin.RaidingCampUpgradeDef>
+    <defName>Kurin_CampUpgrade_Bedrolls</defName>
+    <label>bedrolls</label>
+    <effectDescription>time between camp raids is reduced by 20%</effectDescription>
+    <requiredLevel>1</requiredLevel>
+    <stuffCategoryRequirements>
+      <li>
+        <stuffCategory>Leathery</stuffCategory>
+        <count>200</count>
+      </li>
+    </stuffCategoryRequirements>
+    <tributeIntervalReduction>0.2</tributeIntervalReduction>
+  </Kurin.RaidingCampUpgradeDef>
+
+  <!-- ==================== Level 2 -> Level 3 ==================== -->
+
+  <!--AI translation,might need to clarify-->
+  <Kurin.RaidingCampUpgradeDef>
+    <defName>Kurin_CampUpgrade_Mortar</defName>
+    <label>mortar emplacement</label>
+    <effectDescription>mortars will appear during camp defense quests, and you can request mortar support via the comms console when your colony is attacked</effectDescription>
+    <requiredLevel>2</requiredLevel>
+    <thingRequirements>
+      <li>
+        <thingDef>ComponentIndustrial</thingDef>
+        <count>24</count>
+      </li>
+      <li>
+        <thingDef>Steel</thingDef>
+        <count>600</count>
+      </li>
+      <li>
+        <thingDef>ReinforcedBarrel</thingDef>
+        <count>5</count>
+      </li>
+    </thingRequirements>
+    <unlockMortar>true</unlockMortar>
+    <unlockMortarSupport>true</unlockMortarSupport>
+  </Kurin.RaidingCampUpgradeDef>
+
+  <!--AI translation,might need to clarify-->
+  <Kurin.RaidingCampUpgradeDef>
+    <defName>Kurin_CampUpgrade_Medical</defName>
+    <label>medical supplies</label>
+    <effectDescription>time between camp raids is reduced by 20%</effectDescription>
+    <requiredLevel>2</requiredLevel>
+    <thingRequirements>
+      <li>
+        <thingDef>MedicineIndustrial</thingDef>
+        <count>30</count>
+      </li>
+      <li>
+        <thingDef>MedicineHerbal</thingDef>
+        <count>20</count>
+      </li>
+      <li>
+        <thingDef>Neutroamine</thingDef>
+        <count>20</count>
+      </li>
+    </thingRequirements>
+    <tributeIntervalReduction>0.2</tributeIntervalReduction>
+  </Kurin.RaidingCampUpgradeDef>
+
+  <!--AI translation,might need to clarify-->
+  <Kurin.RaidingCampUpgradeDef>
+    <defName>Kurin_CampUpgrade_Logistics2</defName>
+    <label>logistics supplies II</label>
+    <effectDescription>camp defense quests will field 50% more defenders and raid tribute output increases by 20%</effectDescription>
+    <requiredLevel>2</requiredLevel>
+    <nutritionRequired>150</nutritionRequired>
+    <thingRequirements>
+      <li>
+        <thingDef>WoodLog</thingDef>
+        <count>200</count>
+      </li>
+    </thingRequirements>
+    <defensePersonnelBonus>0.5</defensePersonnelBonus>
+    <tributeValueBonus>0.2</tributeValueBonus>
+  </Kurin.RaidingCampUpgradeDef>
+
+  <!--AI translation,might need to clarify-->
+  <Kurin.RaidingCampUpgradeDef>
+    <defName>Kurin_CampUpgrade_Weapons2</defName>
+    <label>weapon upgrades II</label>
+    <effectDescription>camp defender weaponry and raid tribute output increase by 20%</effectDescription>
+    <requiredLevel>2</requiredLevel>
+    <weaponMarketValueRequired>6000</weaponMarketValueRequired>
+    <defenseWeaponBonus>0.2</defenseWeaponBonus>
+    <tributeValueBonus>0.2</tributeValueBonus>
+  </Kurin.RaidingCampUpgradeDef>
+
+  <!--AI translation,might need to clarify-->
+  <Kurin.RaidingCampUpgradeDef>
+    <defName>Kurin_CampUpgrade_Comms</defName>
+    <label>comms console expansion</label>
+    <effectDescription>the camp is more likely to raid exotic goods traders, and you can hire Battle Foxes via the comms console</effectDescription>
+    <requiredLevel>2</requiredLevel>
+    <thingRequirements>
+      <li>
+        <thingDef>Steel</thingDef>
+        <count>480</count>
+      </li>
+      <li>
+        <thingDef>ComponentIndustrial</thingDef>
+        <count>16</count>
+      </li>
+    </thingRequirements>
+    <exoticTraderWeightBonus>2.0</exoticTraderWeightBonus>
+    <unlockCommsMercenary>true</unlockCommsMercenary>
+  </Kurin.RaidingCampUpgradeDef>
+
+  <!--AI translation,might need to clarify-->
+  <Kurin.RaidingCampUpgradeDef>
+    <defName>Kurin_CampUpgrade_TentsAndBeds</defName>
+    <label>tents and beds</label>
+    <effectDescription>time between camp raids is reduced by 20% and raid tribute output increases by 20%</effectDescription>
+    <requiredLevel>2</requiredLevel>
+    <thingRequirements>
+      <li>
+        <thingDef>Synthread</thingDef>
+        <count>400</count>
+      </li>
+    </thingRequirements>
+    <tributeIntervalReduction>0.2</tributeIntervalReduction>
+    <tributeValueBonus>0.2</tributeValueBonus>
+  </Kurin.RaidingCampUpgradeDef>
+
+</Defs>

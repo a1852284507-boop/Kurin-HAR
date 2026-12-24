@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN:
+    <li>questName->The Warlord's Challenge</li>
+  -->
+  <Kurin_Quest_WarlordChallenge.questNameRules.rulesStrings>
+    <li>questName->军阀的挑战</li>
+  </Kurin_Quest_WarlordChallenge.questNameRules.rulesStrings>
+
+  <!-- EN:
+    <li>questDescription->A Battle Foxes warlord has come alone to the edge of your colony. She has heard that [challengerName] fights better than anyone she has ever known and, as she was told, is quite handsome. She challenges [challengerName] step outside the colony for a short duel.\n\nIf your colonist wins, she may join your colony, and your relations with the Battle Foxes will improve.</li>
+  -->
+  <Kurin_Quest_WarlordChallenge.questDescriptionRules.rulesStrings>
+    <li>questDescription->一名战争之狐的军阀孤身来到你的殖民地外，似乎是听说了你们殖民地的[challengerName]战力高超…且十分英俊？她决定邀请[challengerName]短暂的到殖民地外进行一场比武。\n\n如果殖民者获胜的话，她可能会加入你的殖民地，同时你也会获得战争之狐的好感。</li>
+  </Kurin_Quest_WarlordChallenge.questDescriptionRules.rulesStrings>
+
+</LanguageData>

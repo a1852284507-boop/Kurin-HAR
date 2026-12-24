@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <!-- EN: caravan raid site -->
+  <Kurin_SitePart_RaidInvitation.label>敌对商队营地</Kurin_SitePart_RaidInvitation.label>
+  <!-- EN: A hostile caravan is camped here, and raiders are gathering to strike it. Join the raid to share in the spoils. -->
+  <Kurin_SitePart_RaidInvitation.description>一支敌对商队驻扎在这里，战争之狐的袭击者们正集结准备发起攻击。</Kurin_SitePart_RaidInvitation.description>
+  <!-- EN: Join the raid -->
+  <Kurin_SitePart_RaidInvitation.approachOrderString>加入劫掠</Kurin_SitePart_RaidInvitation.approachOrderString>
+  <!-- EN: Moving to join the raid. -->
+  <Kurin_SitePart_RaidInvitation.approachingReportString>正在前往敌方商队营地。</Kurin_SitePart_RaidInvitation.approachingReportString>
+  <!-- EN: Raid site -->
+  <Kurin_SitePart_RaidInvitation.arrivedLetterLabelPart>袭击目标商队</Kurin_SitePart_RaidInvitation.arrivedLetterLabelPart>
+  <!-- EN: A hostile caravan is camped here. Your allies are ready to strike. -->
+  <Kurin_SitePart_RaidInvitation.arrivedLetter>一支敌对商队驻扎在这里。战争之狐的袭击者们已做好攻击准备。</Kurin_SitePart_RaidInvitation.arrivedLetter>
+
+</LanguageData>

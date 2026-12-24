@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <!-- ==================== 等级 1 -> 2 ==================== -->
+
+  <!-- EN: mini-turrets -->
+  <Kurin_CampUpgrade_MiniTurrets.label>小型炮塔</Kurin_CampUpgrade_MiniTurrets.label>
+  <!-- EN: mini-turrets will appear during camp defense quests -->
+  <Kurin_CampUpgrade_MiniTurrets.effectDescription>小型炮塔会出现在营地防御任务中</Kurin_CampUpgrade_MiniTurrets.effectDescription>
+
+  <!-- EN: sandbags -->
+  <Kurin_CampUpgrade_Sandbags.label>沙袋</Kurin_CampUpgrade_Sandbags.label>
+  <!-- EN: sandbags will appear during camp defense quests -->
+  <Kurin_CampUpgrade_Sandbags.effectDescription>沙袋将会出现在营地防御任务中</Kurin_CampUpgrade_Sandbags.effectDescription>
+
+  <!-- EN: logistics supplies -->
+  <Kurin_CampUpgrade_Logistics1.label>后勤补给</Kurin_CampUpgrade_Logistics1.label>
+  <!-- EN: camp defense quests will field 50% more defenders -->
+  <Kurin_CampUpgrade_Logistics1.effectDescription>营地防御任务中会出现的兵员增加50%</Kurin_CampUpgrade_Logistics1.effectDescription>
+
+  <!-- EN: infrastructure -->
+  <Kurin_CampUpgrade_Infrastructure.label>基础设施</Kurin_CampUpgrade_Infrastructure.label>
+  <!-- EN: the camp's trade stock increases by 30% and raid tribute output increases by 10% -->
+  <Kurin_CampUpgrade_Infrastructure.effectDescription>营地的销售物资量增加30%，劫掠产出增加10%</Kurin_CampUpgrade_Infrastructure.effectDescription>
+
+  <!-- EN: weapon upgrades -->
+  <Kurin_CampUpgrade_Weapons1.label>强化武器</Kurin_CampUpgrade_Weapons1.label>
+  <!-- EN: camp defender weaponry and raid tribute output increase by 10% -->
+  <Kurin_CampUpgrade_Weapons1.effectDescription>营地的武器和劫掠产出增加10%</Kurin_CampUpgrade_Weapons1.effectDescription>
+
+  <!-- EN: bedrolls -->
+  <Kurin_CampUpgrade_Bedrolls.label>睡袋</Kurin_CampUpgrade_Bedrolls.label>
+  <!-- EN: time between camp raids is reduced by 20% -->
+  <Kurin_CampUpgrade_Bedrolls.effectDescription>营地的劫掠所需时间减少20%</Kurin_CampUpgrade_Bedrolls.effectDescription>
+
+  <!-- ==================== 等级 2 -> 3 ==================== -->
+
+  <!-- EN: mortar emplacement -->
+  <Kurin_CampUpgrade_Mortar.label>迫击炮阵地</Kurin_CampUpgrade_Mortar.label>
+  <!-- EN: mortars will appear during camp defense quests, and you can request mortar support via the comms console when your colony is attacked -->
+  <Kurin_CampUpgrade_Mortar.effectDescription>营地防御任务中会出现迫击炮，基地被袭击时，你可以通过通讯台请求迫击炮支援</Kurin_CampUpgrade_Mortar.effectDescription>
+
+  <!-- EN: medical supplies -->
+  <Kurin_CampUpgrade_Medical.label>医疗物资</Kurin_CampUpgrade_Medical.label>
+  <!-- EN: time between camp raids is reduced by 20% -->
+  <Kurin_CampUpgrade_Medical.effectDescription>营地的劫掠所需时间减少20%</Kurin_CampUpgrade_Medical.effectDescription>
+
+  <!-- EN: logistics supplies II -->
+  <Kurin_CampUpgrade_Logistics2.label>后勤补给II</Kurin_CampUpgrade_Logistics2.label>
+  <!-- EN: camp defense quests will field 50% more defenders and raid tribute output increases by 20% -->
+  <Kurin_CampUpgrade_Logistics2.effectDescription>营地的防守任务中会出现的兵员增加50%，劫掠获得的物资增加20%</Kurin_CampUpgrade_Logistics2.effectDescription>
+
+  <!-- EN: weapon upgrades II -->
+  <Kurin_CampUpgrade_Weapons2.label>强化武器II</Kurin_CampUpgrade_Weapons2.label>
+  <!-- EN: camp defender weaponry and raid tribute output increase by 20% -->
+  <Kurin_CampUpgrade_Weapons2.effectDescription>营地守军的武器和劫掠产出增加20%</Kurin_CampUpgrade_Weapons2.effectDescription>
+
+  <!-- EN: comms console expansion -->
+  <Kurin_CampUpgrade_Comms.label>增建通讯台</Kurin_CampUpgrade_Comms.label>
+  <!-- EN: the camp is more likely to raid exotic goods traders, and you can hire Battle Foxes via the comms console -->
+  <Kurin_CampUpgrade_Comms.effectDescription>增加营地袭击稀有品贸易商的概率，你可以通过通讯台雇佣战争之狐的魅狐来加入你的殖民地。</Kurin_CampUpgrade_Comms.effectDescription>
+
+  <!-- EN: tents and beds -->
+  <Kurin_CampUpgrade_TentsAndBeds.label>帐篷与床</Kurin_CampUpgrade_TentsAndBeds.label>
+  <!-- EN: time between camp raids is reduced by 20% and raid tribute output increases by 20% -->
+  <Kurin_CampUpgrade_TentsAndBeds.effectDescription>营地劫掠所需时间减少20%，劫掠产出增加20%</Kurin_CampUpgrade_TentsAndBeds.effectDescription>
+
+</LanguageData>

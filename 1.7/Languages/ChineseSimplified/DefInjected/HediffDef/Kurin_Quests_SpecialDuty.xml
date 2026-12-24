@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <!-- EN: exhausted -->
+  <Kurin_SpecialDuty_Exhausted.label>精疲力竭</Kurin_SpecialDuty_Exhausted.label>
+  <!-- EN: Severe fatigue from prolonged strenuous labor... It will take quite some time to recover. -->
+  <Kurin_SpecialDuty_Exhausted.description>长时间的劳动导致的精力透支…需要一段时间才能恢复。</Kurin_SpecialDuty_Exhausted.description>
+
+</LanguageData>

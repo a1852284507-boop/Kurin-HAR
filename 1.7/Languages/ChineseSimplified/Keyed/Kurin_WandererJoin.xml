@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Kurin_WandererJoin_LetterLabel>魅狐流浪者希望加入：{PAWN_nameDef}</Kurin_WandererJoin_LetterLabel>
+  <Kurin_WandererJoin_LetterText>一位名叫{PAWN_nameDef}的{PAWN_title}来到了你的殖民地附近。作为一名魅狐，{PAWN_subject}身后轻轻摇曳着三条美丽的尾巴，并请求加入你的殖民地。\n\n你可以选择接纳{PAWN_objective}，或者拒绝{PAWN_objective}的请求让{PAWN_objective}离开。</Kurin_WandererJoin_LetterText>
+
+</LanguageData>

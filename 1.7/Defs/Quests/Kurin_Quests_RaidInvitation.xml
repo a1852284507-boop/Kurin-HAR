@@ -1,0 +1,89 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!--
+    ========================================================================
+    Raid Invitation
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    Triggered by IncidentDef Kurin_Incident_RaidInvitation (GiveQuest).
+    The root node only passes TestRun / starts when the player's relation
+    with Battle Foxes (Kurin_Faction_Hostile) is Ally (friendly), and picks
+    a target faction that is hostile to both the player and the Battle
+    Foxes and has a trader pawn group configured for its caravan.
+    ========================================================================
+  -->
+
+  <QuestScriptDef>
+    <defName>Kurin_Quest_RaidInvitation</defName>
+    <isRootSpecial>true</isRootSpecial>
+    <autoAccept>false</autoAccept>
+    <expireDaysRange>1~2</expireDaysRange>
+    <rootSelectionWeight>0</rootSelectionWeight>
+    <layerWhitelist>
+      <li>Surface</li>
+    </layerWhitelist>
+
+    <questNameRules>
+      <rulesStrings>
+        <li>questName-&gt;Raid Invitation</li>
+      </rulesStrings>
+    </questNameRules>
+
+    <questDescriptionRules>
+      <rulesStrings>
+        <li>questDescription-&gt;The warlords of the [battleFoxes_name] are planning to raid a caravan belonging to [targetFaction_name], and they want to split the spoils if you aid them.\n\nIf you join the raid and successfully attack the target, you are allowed to take a portion of the spoils. (Colonists who value raiding will approve.)</li>
+      </rulesStrings>
+    </questDescriptionRules>
+
+    <root Class="Kurin.QuestNode_Root_RaidInvitation" />
+  </QuestScriptDef>
+
+  <IncidentDef>
+    <defName>Kurin_Incident_RaidInvitation</defName>
+    <label>Raid Invitation</label>
+    <category>GiveQuest</category>
+    <targetTags>
+      <li>World</li>
+    </targetTags>
+    <workerClass>Kurin.IncidentWorker_KurinRaidInvitation</workerClass>
+    <questScriptDef>Kurin_Quest_RaidInvitation</questScriptDef>
+    <baseChance>0.5</baseChance>
+    <minRefireDays>15</minRefireDays>
+    <minPopulation>1</minPopulation>
+  </IncidentDef>
+
+  <SitePartDef ParentName="Outpost">
+    <defName>Kurin_SitePart_RaidInvitation</defName>
+    <!--AI translation,might need to clearify-->
+    <label>caravan raid site</label>
+    <!--AI translation,might need to clearify-->
+    <description>A hostile caravan is camped here, raiders from battle foxes are gathering to strike it.</description>
+    <!--AI translation,might need to clearify-->
+    <approachOrderString>Join the raid</approachOrderString>
+    <!--AI translation,might need to clearify-->
+    <approachingReportString>Moving to join the raid.</approachingReportString>
+    <!--AI translation,might need to clearify-->
+    <arrivedLetterLabelPart>Raid site</arrivedLetterLabelPart>
+    <!--AI translation,might need to clearify-->
+    <arrivedLetter>A hostile caravan is camped here. Raiders are ready to strike.</arrivedLetter>
+    <workerClass>Kurin.SitePartWorker_RaidInvitation</workerClass>
+    <disallowsAutomaticDetectionTimerStart>true</disallowsAutomaticDetectionTimerStart>
+    <tags Inherit="False" />
+    <modExtensions>
+      <li Class="Kurin.RaidInvitationLootRule">
+        <!-- 至少留下的战利品 = 胜利时场上物品(不含pawn携带物)总价值 × 该比例 -->
+        <minLootPercent>0.5</minLootPercent>
+        <!-- 低于要求离开时最多扣多少好感（按缺口比例折算，最少扣1） -->
+        <goodwillPenalty>15</goodwillPenalty>
+      </li>
+    </modExtensions>
+  </SitePartDef>
+
+  <GenStepDef>
+    <defName>Kurin_GenStep_RaidInvitation</defName>
+    <linkWithSite>Kurin_SitePart_RaidInvitation</linkWithSite>
+    <order>400</order>
+    <genStep Class="Kurin.GenStep_KurinRaidInvitation" />
+  </GenStepDef>
+
+</Defs>

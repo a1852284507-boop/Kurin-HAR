@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!--
+    ========================================================================
+    The Warlord's Challenge (军阀的挑战)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    Triggered naturally when Battle Foxes (Kurin_Faction_Hostile) are
+    Neutral or Ally and the player has an adult male colonist with Melee or
+    Shooting > 15 (16+) and PawnBeauty >= 0.
+    The warlord walks to the edge of the colony and waits for the
+    challenged colonist to step outside for a short off-map duel.
+    ========================================================================
+  -->
+
+  <LetterDef>
+    <defName>Kurin_Letter_WarlordChallengeJoin</defName>
+    <letterClass>Kurin.ChoiceLetter_WarlordChallengeJoin</letterClass>
+    <color>(118, 173, 108)</color>
+    <flashColor>(145, 224, 130)</flashColor>
+    <flashInterval>40</flashInterval>
+    <bounce>true</bounce>
+    <arriveSound>LetterArrive_Good</arriveSound>
+  </LetterDef>
+
+  <JobDef>
+    <defName>Kurin_Job_WarlordChallengeAccept</defName>
+    <driverClass>Kurin.JobDriver_WarlordChallengeAccept</driverClass>
+    <reportString>stepping outside to duel TargetA.</reportString>
+    <casualInterruptible>false</casualInterruptible>
+  </JobDef>
+
+  <JobDef>
+    <defName>Kurin_Job_WarlordChallengeDecline</defName>
+    <driverClass>Kurin.JobDriver_WarlordChallengeDecline</driverClass>
+    <reportString>declining TargetA's challenge.</reportString>
+    <casualInterruptible>false</casualInterruptible>
+  </JobDef>
+
+  <JobDef>
+    <defName>Kurin_Job_WarlordChallengeExit</defName>
+    <driverClass>Kurin.JobDriver_WarlordChallengeExit</driverClass>
+    <reportString>heading outside the colony for a duel.</reportString>
+    <casualInterruptible>false</casualInterruptible>
+  </JobDef>
+
+  <QuestScriptDef>
+    <defName>Kurin_Quest_WarlordChallenge</defName>
+    <rootSelectionWeight>0.6</rootSelectionWeight>
+    <minRefireDays>15</minRefireDays>
+    <autoAccept>true</autoAccept>
+    <sendAvailableLetter>false</sendAvailableLetter>
+    <layerWhitelist>
+      <li>Surface</li>
+    </layerWhitelist>
+
+    <questNameRules>
+      <rulesStrings>
+        <li>questName-&gt;The Warlord's Challenge</li>
+      </rulesStrings>
+    </questNameRules>
+
+    <questDescriptionRules>
+      <rulesStrings>
+        <li>questDescription-&gt;A Battle Foxes warlord has come alone to the edge of your colony. She has heard that [challengerName] fights better than anyone she has ever known and, as she was told, is quite handsome. She challenges [challengerName] to step outside the colony for a short duel.\n\nIf your colonist wins, she may join your colony, and your relations with the Battle Foxes will improve.</li>
+      </rulesStrings>
+    </questDescriptionRules>
+
+    <root Class="Kurin.QuestNode_Root_WarlordChallenge" />
+
+    <modExtensions>
+      <li Class="Kurin.WarlordChallengeConfig">
+        <minCombatSkill>16</minCombatSkill>
+        <minBeauty>0</minBeauty>
+        <waitDays>2.0</waitDays>
+        <duelDurationHours>4.0</duelDurationHours>
+        <joinOfferDays>2.0</joinOfferDays>
+        <winGoodwillGain>20</winGoodwillGain>
+        <loseGoodwillGain>0</loseGoodwillGain>
+        <baseJoinChance>0.30</baseJoinChance>
+        <joinChancePerBeauty>0.20</joinChancePerBeauty>
+        <playerWinBonus>0.08</playerWinBonus>
+        <minWinChance>0.15</minWinChance>
+        <maxWinChance>0.90</maxWinChance>
+        <winnerBruiseCount>2</winnerBruiseCount>
+        <loserBruiseCount>4</loserBruiseCount>
+      </li>
+    </modExtensions>
+  </QuestScriptDef>
+
+</Defs>

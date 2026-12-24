@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <!-- EN: offering tribute to TargetA. -->
+  <Kurin_Job_ParleyTribute.reportString>正在向TargetA缴纳物资。</Kurin_Job_ParleyTribute.reportString>
+  <!-- EN: bargaining with TargetA. -->
+  <Kurin_Job_ParleyBargain.reportString>正在与TargetA讨价还价。</Kurin_Job_ParleyBargain.reportString>
+
+</LanguageData>

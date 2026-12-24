@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Quest status and inspect string -->
+  <!--AI translation,might need to clearify-->
+  <Kurin_UrgentParley_QuestDemandLine>They are demanding goods worth {0} silver.</Kurin_UrgentParley_QuestDemandLine>
+  <!--AI translation,might need to clearify-->
+  <Kurin_UrgentParley_StatusTimeoutLeaving>parley expired, negotiator is leaving (raid will begin once they leave)</Kurin_UrgentParley_StatusTimeoutLeaving>
+  <!--AI translation,might need to clearify-->
+  <Kurin_UrgentParley_InspectLine>Demanded tribute: {0} silver ({1} left)</Kurin_UrgentParley_InspectLine>
+  <!--AI translation,might need to clearify-->
+  <Kurin_UrgentParley_InspectLeaving>Parley broken, leaving</Kurin_UrgentParley_InspectLeaving>
+
+  <!-- Float menu -->
+  <!--AI translation,might need to clearify-->
+  <Kurin_UrgentParley_FloatOfferTribute>Offer goods to {0}</Kurin_UrgentParley_FloatOfferTribute>
+  <!--AI translation,might need to clearify-->
+  <Kurin_UrgentParley_FloatBargain>Bargain with {0}</Kurin_UrgentParley_FloatBargain>
+  <!--AI translation,might need to clearify-->
+  <Kurin_UrgentParley_FloatBargainUsed>Bargain with {0} (already attempted)</Kurin_UrgentParley_FloatBargainUsed>
+
+  <!-- Bargaining outcomes (blue letter) -->
+  <!--AI translation,might need to clearify-->
+  <Kurin_UrgentParley_BargainBadLabel>Bad Negotiation</Kurin_UrgentParley_BargainBadLabel>
+  <!--AI translation,might need to clearify-->
+  <Kurin_UrgentParley_BargainBadText>The negotiation went terribly. Your colonist's demeanor seemed to convince them that your colony is weaker and more helpless than expected...\n\nThey have decided to demand even more.\nCurrent demand: {0} silver</Kurin_UrgentParley_BargainBadText>
+
+  <!--AI translation,might need to clearify-->
+  <Kurin_UrgentParley_BargainFailLabel>Failed</Kurin_UrgentParley_BargainFailLabel>
+  <!--AI translation,might need to clearify-->
+  <Kurin_UrgentParley_BargainFailText>Your colonist failed to change their minds. They insist on the original amount.</Kurin_UrgentParley_BargainFailText>
+
+  <!--AI translation,might need to clearify-->
+  <Kurin_UrgentParley_BargainMildLabel>Mildly Impressed</Kurin_UrgentParley_BargainMildLabel>
+  <!--AI translation,might need to clearify-->
+  <Kurin_UrgentParley_BargainMildText>Your colonist managed to impress them. Perhaps they think your colony is stronger than it looks, or see a potential partner...\n\nThey have decided to give you a discount.\nCurrent demand: {0} silver</Kurin_UrgentParley_BargainMildText>
+
+  <!--AI translation,might need to clearify-->
+  <Kurin_UrgentParley_BargainPersuadeLabel>Effectively Persuaded</Kurin_UrgentParley_BargainPersuadeLabel>
+  <!--AI translation,might need to clearify-->
+  <Kurin_UrgentParley_BargainPersuadeText>Your colonist persuaded them with remarkable eloquence. They now believe attacking your colony isn't worth the trouble, or would waste a valuable potential partner.\n\nGoodwill with Battle Foxes increased by {0}.\nThey have decided to call off the attack.</Kurin_UrgentParley_BargainPersuadeText>
+
+  <!-- Tribute dialog and confirmation -->
+  <!--AI translation,might need to clearify-->
+  <Kurin_UrgentParley_ConfirmTitle>Urgent Parley</Kurin_UrgentParley_ConfirmTitle>
+  <!--AI translation,might need to clearify-->
+  <Kurin_UrgentParley_ConfirmInsufficient>You have offered {0} silver worth of goods, which is {1} silver short. If you insist on this, they will launch their attack immediately.</Kurin_UrgentParley_ConfirmInsufficient>
+  <!--AI translation,might need to clearify-->
+  <Kurin_UrgentParley_ConfirmSufficient>You have offered enough goods. In addition, the extra goods you offered will grant {0} goodwill with the Battle Foxes.</Kurin_UrgentParley_ConfirmSufficient>
+
+  <!-- Outcome letters -->
+  <!--AI translation,might need to clearify-->
+  <Kurin_UrgentParley_TributeSuccessLabel>Tribute Paid</Kurin_UrgentParley_TributeSuccessLabel>
+  <!--AI translation,might need to clearify-->
+  <Kurin_UrgentParley_TributeSuccessText>You offered enough goods. The kurins of {0} consider this sufficient proof of your sincerity and have decided to withdraw.</Kurin_UrgentParley_TributeSuccessText>
+  <!--AI translation,might need to clearify-->
+  <Kurin_UrgentParley_TributeSuccessGoodwillLine>Goodwill with {0} increased by {1}.</Kurin_UrgentParley_TributeSuccessGoodwillLine>
+
+  <!--AI translation,might need to clearify-->
+  <Kurin_UrgentParley_RaidLabel>Raid: {0}</Kurin_UrgentParley_RaidLabel>
+  <!--AI translation,might need to clearify-->
+  <Kurin_UrgentParley_RaidKilledText>The negotiator was killed. The kurins of {0} are furious and will launch their attack immediately.</Kurin_UrgentParley_RaidKilledText>
+  <!--AI translation,might need to clearify-->
+  <Kurin_UrgentParley_RaidAttackedText>You showed hostility toward the negotiator, angering the kurins of {0}. They will launch their attack immediately.</Kurin_UrgentParley_RaidAttackedText>
+  <!--AI translation,might need to clearify-->
+  <Kurin_UrgentParley_RaidInsufficientText>{0} believe the goods you offered fall far short of their expectations. The gathering mercenaries have launched their attack immediately.</Kurin_UrgentParley_RaidInsufficientText>
+
+  <!--AI translation,might need to clearify-->
+  <Kurin_UrgentParley_TimeoutLeavingLabel>Parley Expired</Kurin_UrgentParley_TimeoutLeavingLabel>
+  <!--AI translation,might need to clearify-->
+  <Kurin_UrgentParley_TimeoutLeavingText>You failed to reach an agreement and the negotiator has decided to leave. The kurins of {0} will launch their attack immediately after the negotiator departs.</Kurin_UrgentParley_TimeoutLeavingText>
+  <!--AI translation,might need to clearify-->
+  <Kurin_UrgentParley_RaidTimeoutText>The negotiator has left. The kurins of {0} have launched their attack immediately.</Kurin_UrgentParley_RaidTimeoutText>
+
+  <!-- Debug messages -->
+  <!--AI translation,might need to clearify-->
+  <Kurin_UrgentParley_DebugNeedBattleFoxes>No active Battle Foxes faction found to start Urgent Parley.</Kurin_UrgentParley_DebugNeedBattleFoxes>
+  <!--AI translation,might need to clearify-->
+  <Kurin_UrgentParley_DebugNeedMap>No valid player surface home map found.</Kurin_UrgentParley_DebugNeedMap>
+  <!--AI translation,might need to clearify-->
+  <Kurin_UrgentParley_DebugFailed>Failed to start Urgent Parley quest (check Battle Foxes relation or log).</Kurin_UrgentParley_DebugFailed>
+
+</LanguageData>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <!-- EN:
+    <li>questName->Assisting Raiding Camp Build</li>
+  -->
+  <Kurin_Quest_RaidingCamp.questNameRules.rulesStrings>
+    <li>questName->协助建立劫掠营地</li>
+  </Kurin_Quest_RaidingCamp.questNameRules.rulesStrings>
+
+  <!-- EN:
+    <li>questDescription->The [battleFoxes_name]' warlords intend to build a raiding outpost near [map_definite]. In exchange for protection from your colonists, the [battleFoxes_name] will send tribute to [map_definite] after every successful raid they conduct.\n\nHowever, the [battleFoxes_name] expect you to contribute defenders and resources if their camp is raided.</li>
+  -->
+  <Kurin_Quest_RaidingCamp.questDescriptionRules.rulesStrings>
+    <li>questDescription->[battleFoxes_name]的军阀们决定在[map_definite]周围建造一处掠夺哨站，作为过路费，以及对那些不好出手的赃物的处理，每次劫掠后她们都会把一部分劫掠到的物资送到你的营地。\n\n不过，对方说，若想长期从此获益，需要协助她们建造和保卫这处营地。</li>
+  </Kurin_Quest_RaidingCamp.questDescriptionRules.rulesStrings>
+
+  <!-- EN:
+    <li>questName->Raiding Camp Relocation</li>
+  -->
+  <Kurin_Quest_RaidingCampRelocate.questNameRules.rulesStrings>
+    <li>questName->协助劫掠营地搬迁</li>
+  </Kurin_Quest_RaidingCampRelocate.questNameRules.rulesStrings>
+
+  <!-- EN:
+    <li>questDescription->[map_definite] is now too far from the [battleFoxes_name]' raiding outpost (Lv. [campLevel]). The warlords are proposing to dismantle and relocate the outpost closer to [map_definite].\n\nRelocation will take [relocateDays] days, and the outpost will retain its current level once re-established.</li>
+  -->
+  <Kurin_Quest_RaidingCampRelocate.questDescriptionRules.rulesStrings>
+    <li>questDescription->[map_definite]目前距离[battleFoxes_name]的劫掠营地过远。军阀们向你提议提议拆迁哨站，并将其迁移到[map_definite]附近。\n\n搬迁需要 [relocateDays] 天时间，重建完成后将保留原有等级。\n\n在你接受此任务后，她们会立刻开始搬迁。</li>
+  </Kurin_Quest_RaidingCampRelocate.questDescriptionRules.rulesStrings>
+
+  <!-- EN:
+    <li>questName->Raiding Camp Upgrade: [upgradeLabel]</li>
+  -->
+  <Kurin_Quest_RaidingCampUpgrade.questNameRules.rulesStrings>
+    <li>questName->营地升级：[upgradeLabel]</li>
+  </Kurin_Quest_RaidingCampUpgrade.questNameRules.rulesStrings>
+
+  <!-- EN:
+    <li>questDescription->The leader of the [battleFoxes_name]' raiding camp has contacted you. They would like your assistance in completing [upgradeLabel]. Once completed, [upgradeEffect]. To complete this project, bring [materialList] to [campLabel].</li>
+  -->
+  <Kurin_Quest_RaidingCampUpgrade.questDescriptionRules.rulesStrings>
+    <li>questDescription->[battleFoxes_name]的掠袭营地负责人联系了你，她们希望你能协助完成[upgradeLabel]，完成后，[upgradeEffect]，若想完成，你需要携带[materialList]前往[campLabel]。</li>
+  </Kurin_Quest_RaidingCampUpgrade.questDescriptionRules.rulesStrings>
+
+</LanguageData>

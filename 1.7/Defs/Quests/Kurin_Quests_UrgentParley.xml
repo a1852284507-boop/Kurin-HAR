@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!--
+    ========================================================================
+    Urgent Parley (紧急谈判)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    Replaces a percentage of regular Battle Foxes (Kurin_Faction_Hostile)
+    RaidEnemy raids with a neutral hidden-faction negotiator wearing the
+    exact same faction name.
+    ========================================================================
+  -->
+
+  <FactionDef ParentName="FactionBase">
+    <defName>Kurin_Faction_Parley</defName>
+    <label>Battle Foxes</label>
+    <fixedName>Battle Foxes</fixedName>
+    <description>Kurins who see combat as the only way of protecting their people.</description>
+    <colorSpectrum>
+      <li>(216, 89, 5)</li>
+    </colorSpectrum>
+    <hidden>true</hidden>
+    <naturalEnemy>false</naturalEnemy>
+    <permanentEnemy>false</permanentEnemy>
+    <humanlikeFaction>true</humanlikeFaction>
+    <pawnSingular>kurin</pawnSingular>
+    <pawnsPlural>kurins</pawnsPlural>
+    <listOrderPriority>248</listOrderPriority>
+    <settlementGenerationWeight>0</settlementGenerationWeight>
+    <canMakeRandomly>false</canMakeRandomly>
+    <canSiege>false</canSiege>
+    <canStageAttacks>false</canStageAttacks>
+    <leaderTitle>Warlord</leaderTitle>
+    <factionIconPath>Kurin/Faction/TextureNew</factionIconPath>
+    <factionNameMaker>NamerFactionOutlander</factionNameMaker>
+    <settlementNameMaker>NamerSettlementOutlander</settlementNameMaker>
+    <techLevel>Industrial</techLevel>
+    <requiredCountAtGameStart>0</requiredCountAtGameStart>
+    <maxConfigurableAtWorldCreation>0</maxConfigurableAtWorldCreation>
+    <allowedCultures>
+      <li MayRequire="Ludeon.RimWorld.Ideology">Aolarian</li>
+    </allowedCultures>
+    <backstoryFilters>
+      <li>
+        <categories>
+          <li>Kurin_Citizen</li>
+        </categories>
+        <commonality>1</commonality>
+      </li>
+    </backstoryFilters>
+    <xenotypeSet Inherit="False">
+      <xenotypeChances>
+        <KurinXenotype MayRequire="Ludeon.RimWorld.Biotech">999</KurinXenotype>
+      </xenotypeChances>
+    </xenotypeSet>
+  </FactionDef>
+
+  <TraderKindDef>
+    <defName>Kurin_Trader_Parley</defName>
+    <label>negotiator</label>
+    <stockGenerators>
+      <li Class="Kurin.StockGenerator_ParleyAllItems" />
+    </stockGenerators>
+  </TraderKindDef>
+
+  <JobDef>
+    <defName>Kurin_Job_ParleyTribute</defName>
+    <driverClass>Kurin.JobDriver_ParleyTribute</driverClass>
+    <reportString>offering tribute to TargetA.</reportString>
+    <casualInterruptible>false</casualInterruptible>
+  </JobDef>
+
+  <JobDef>
+    <defName>Kurin_Job_ParleyBargain</defName>
+    <driverClass>Kurin.JobDriver_ParleyBargain</driverClass>
+    <reportString>bargaining with TargetA.</reportString>
+    <casualInterruptible>false</casualInterruptible>
+  </JobDef>
+
+  <QuestScriptDef>
+    <defName>Kurin_Quest_UrgentParley</defName>
+    <isRootSpecial>true</isRootSpecial>
+    <autoAccept>true</autoAccept>
+    <sendAvailableLetter>false</sendAvailableLetter>
+    <rootSelectionWeight>0</rootSelectionWeight>
+    <layerWhitelist>
+      <li>Surface</li>
+    </layerWhitelist>
+
+    <questNameRules>
+      <rulesStrings>
+        <li>questName-&gt;Urgent Parley</li>
+      </rulesStrings>
+    </questNameRules>
+
+    <questDescriptionRules>
+      <rulesStrings>
+        <li>questDescription-&gt;The Battle Foxes are gathering outside your colony. However, mercenaries fight for coin, and with enough coin, they may be convinced to raid someone else. One of the raiders wants to know if you are worth their while.\n\nGive them enough goods worth their time, and they will retreat. A colonist with high enough social skill may also dismiss the raiders without payment of tribute.\n\nIf the negotiator is killed, they will start their attack immediately.</li>
+      </rulesStrings>
+    </questDescriptionRules>
+
+    <root Class="Kurin.QuestNode_Root_UrgentParley" />
+
+    <modExtensions>
+      <li Class="Kurin.UrgentParleyConfig">
+        <replaceRaidChance>0.35</replaceRaidChance>
+        <cooldownDays>15</cooldownDays>
+        <stayDays>0.75</stayDays>
+        <silverPerRaidPoint>1.5</silverPerRaidPoint>
+        <minRequiredSilver>300</minRequiredSilver>
+        <maxRequiredSilver>5000</maxRequiredSilver>
+        <badBargainMultiplier>1.30</badBargainMultiplier>
+        <mildBargainMultiplier>0.70</mildBargainMultiplier>
+        <baseTributeGoodwill>5</baseTributeGoodwill>
+        <persuadeGoodwillGain>5</persuadeGoodwillGain>
+        <badWeightCurve>
+          <points>
+            <li>(0, 45)</li>
+            <li>(5, 30)</li>
+            <li>(10, 15)</li>
+            <li>(15, 5)</li>
+            <li>(20, 0)</li>
+          </points>
+        </badWeightCurve>
+        <failWeightCurve>
+          <points>
+            <li>(0, 45)</li>
+            <li>(5, 45)</li>
+            <li>(10, 40)</li>
+            <li>(15, 25)</li>
+            <li>(20, 15)</li>
+          </points>
+        </failWeightCurve>
+        <mildWeightCurve>
+          <points>
+            <li>(0, 9)</li>
+            <li>(5, 20)</li>
+            <li>(10, 35)</li>
+            <li>(15, 45)</li>
+            <li>(20, 45)</li>
+          </points>
+        </mildWeightCurve>
+        <persuadeWeightCurve>
+          <points>
+            <li>(0, 1)</li>
+            <li>(5, 5)</li>
+            <li>(10, 10)</li>
+            <li>(15, 25)</li>
+            <li>(20, 40)</li>
+          </points>
+        </persuadeWeightCurve>
+      </li>
+    </modExtensions>
+  </QuestScriptDef>
+
+</Defs>

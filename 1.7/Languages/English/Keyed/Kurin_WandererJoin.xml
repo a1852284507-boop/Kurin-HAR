@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <!--AI translation,might need to clarify-->
+  <Kurin_WandererJoin_LetterLabel>Kurin wanderer joins: {PAWN_nameDef}</Kurin_WandererJoin_LetterLabel>
+  <!--AI translation,might need to clarify-->
+  <Kurin_WandererJoin_LetterText>A {PAWN_title} named {PAWN_nameDef} has arrived nearby waving three beautiful tails and is asking to join the colony.\n\nYou can accept {PAWN_objective} into the colony, or turn {PAWN_objective} away.</Kurin_WandererJoin_LetterText>
+
+</LanguageData>

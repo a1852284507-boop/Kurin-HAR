@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <!-- EN:
+    <li>questName->A Special Duty</li>
+  -->
+  <Kurin_Quest_SpecialDuty.questNameRules.rulesStrings>
+    <li>questName->特别工作借调</li>
+  </Kurin_Quest_SpecialDuty.questNameRules.rulesStrings>
+
+  <!-- EN:
+    <li>questDescription->A [battleFoxes_name] warlord has contacted you, and she is quite vague about the details. She says she wants to borrow a male colonist from your colony, one who is “strong, fit, and tireless”, for a special “task” that lasts [lendForTicks_duration].\n\nShe promises the colonist will come to no harm.\n\n[deliveryMethod]</li>
+    <li>deliveryMethod(useShuttle==true)->She will send a shuttle to pick up the colonist.</li>
+    <li>deliveryMethod(useShuttle==false)->Bring the colonist to the nearest [battleFoxes_name] settlement or raiding outpost to complete the task.</li>
+  -->
+  <Kurin_Quest_SpecialDuty.questDescriptionRules.rulesStrings>
+    <li>questDescription->[battleFoxes_name]的一名军阀十分含糊其辞地联系了你，说她们需要一名“战斗力强大，精壮且耐力优秀”的男性殖民者进行一项为期[lendForTicks_duration]的特殊工作。\n\n她向你保证，这名殖民者不会受到任何伤害。\n\n[deliveryMethod]</li>
+    <li>deliveryMethod(useShuttle==true)->她会派出穿梭机来接殖民者。</li>
+    <li>deliveryMethod(useShuttle==false)->需要将殖民者带到最近的[battleFoxes_name]据点或劫掠营地来完成任务。</li>
+  </Kurin_Quest_SpecialDuty.questDescriptionRules.rulesStrings>
+
+</LanguageData>

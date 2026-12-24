@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- 任务状态与检查栏 -->
+  <Kurin_UrgentParley_QuestDemandLine>她们想要索要价值{0}银的物资。</Kurin_UrgentParley_QuestDemandLine>
+  <Kurin_UrgentParley_StatusTimeoutLeaving>谈判超时，谈判者正在离开（离开后将立刻发起进攻）</Kurin_UrgentParley_StatusTimeoutLeaving>
+  <Kurin_UrgentParley_InspectLine>谈判索要：{0} 白银（剩余 {1}）</Kurin_UrgentParley_InspectLine>
+  <Kurin_UrgentParley_InspectLeaving>谈判破裂，正在离开</Kurin_UrgentParley_InspectLeaving>
+
+  <!-- 右键菜单 -->
+  <Kurin_UrgentParley_FloatOfferTribute>向 {0} 缴纳物资</Kurin_UrgentParley_FloatOfferTribute>
+  <Kurin_UrgentParley_FloatBargain>与 {0} 讨价还价</Kurin_UrgentParley_FloatBargain>
+  <Kurin_UrgentParley_FloatBargainUsed>与 {0} 讨价还价（已尝试过）</Kurin_UrgentParley_FloatBargainUsed>
+
+  <!-- 讨价还价结果（蓝信封） -->
+  <Kurin_UrgentParley_BargainBadLabel>糟糕的交涉</Kurin_UrgentParley_BargainBadLabel>
+  <Kurin_UrgentParley_BargainBadText>这场交涉的结果非常糟糕，似乎你的殖民者表现的态度让她们认为这是一个比预想中更加软弱而无力的殖民地…\n\n她们决定索要更多的金额。\n目前金额：{0}白银</Kurin_UrgentParley_BargainBadText>
+
+  <Kurin_UrgentParley_BargainFailLabel>未成功</Kurin_UrgentParley_BargainFailLabel>
+  <Kurin_UrgentParley_BargainFailText>你的殖民者似乎并没有改变她们的想法，她们依旧坚持原本的金额。</Kurin_UrgentParley_BargainFailText>
+
+  <Kurin_UrgentParley_BargainMildLabel>轻微打动</Kurin_UrgentParley_BargainMildLabel>
+  <Kurin_UrgentParley_BargainMildText>你的殖民者成功的打动了她们，或许是她们认为你的殖民地比想象中强大，又或是一个潜在的合作对象…\n\n她们决定给予你一些折扣。\n目前金额：{0}白银</Kurin_UrgentParley_BargainMildText>
+
+  <Kurin_UrgentParley_BargainPersuadeLabel>有效说服</Kurin_UrgentParley_BargainPersuadeLabel>
+  <Kurin_UrgentParley_BargainPersuadeText>你的殖民者以神乎其技的方式说服了她们，她们现在认为攻击你的殖民地是一件不值得的事情，或是会浪费一个潜在合作伙伴的重大损失。\n\n与战争之狐的关系提升了{0}点。\n她们决定放弃进攻。</Kurin_UrgentParley_BargainPersuadeText>
+
+  <!-- 缴纳物资窗口与确认弹窗 -->
+  <Kurin_UrgentParley_ConfirmTitle>紧急谈判</Kurin_UrgentParley_ConfirmTitle>
+  <Kurin_UrgentParley_ConfirmInsufficient>你目前已提交了{0}白银的物资，还差{1}白银，如果你坚持如此，她们将会立刻发起进攻。</Kurin_UrgentParley_ConfirmInsufficient>
+  <Kurin_UrgentParley_ConfirmSufficient>你目前已提交了足够的物资，除此之外，你给予的额外物资还将获得{0}点战争之狐的好感度。</Kurin_UrgentParley_ConfirmSufficient>
+
+  <!-- 结局信封 -->
+  <Kurin_UrgentParley_TributeSuccessLabel>破财免灾</Kurin_UrgentParley_TributeSuccessLabel>
+  <Kurin_UrgentParley_TributeSuccessText>你付出了足够的物资，{0}的魅狐们认为这些足够表达你的诚意，决定撤军。</Kurin_UrgentParley_TributeSuccessText>
+  <Kurin_UrgentParley_TributeSuccessGoodwillLine>与{0}的关系提高了{1}点。</Kurin_UrgentParley_TributeSuccessGoodwillLine>
+
+  <Kurin_UrgentParley_RaidLabel>袭击：{0}</Kurin_UrgentParley_RaidLabel>
+  <Kurin_UrgentParley_RaidKilledText>谈判者被杀害了，{0}的魅狐们非常愤怒，她们将立刻发起攻击。</Kurin_UrgentParley_RaidKilledText>
+  <Kurin_UrgentParley_RaidAttackedText>你对谈判者展现出了敌意，这让{0}的魅狐们感到愤怒，她们将立刻发起攻击。</Kurin_UrgentParley_RaidAttackedText>
+  <Kurin_UrgentParley_RaidInsufficientText>{0}认为你提交的物资远远不足够她们的预期所得，集结在外的雇佣兵们立刻发起了进攻。</Kurin_UrgentParley_RaidInsufficientText>
+
+  <Kurin_UrgentParley_TimeoutLeavingLabel>谈判超时</Kurin_UrgentParley_TimeoutLeavingLabel>
+  <Kurin_UrgentParley_TimeoutLeavingText>你们没能达成一致，谈判者决定离开，{0}的魅狐将在谈判者离开后立刻发起攻击。</Kurin_UrgentParley_TimeoutLeavingText>
+  <Kurin_UrgentParley_RaidTimeoutText>谈判者已经离开，{0}的魅狐们立刻发起了进攻。</Kurin_UrgentParley_RaidTimeoutText>
+
+  <!-- 调试提示 -->
+  <Kurin_UrgentParley_DebugNeedBattleFoxes>未找到活跃的战争之狐派系，无法触发紧急谈判。</Kurin_UrgentParley_DebugNeedBattleFoxes>
+  <Kurin_UrgentParley_DebugNeedMap>未找到有效的玩家地表定居点地图。</Kurin_UrgentParley_DebugNeedMap>
+  <Kurin_UrgentParley_DebugFailed>无法启动紧急谈判任务（请确认战争之狐处于敌对或查看日志）。</Kurin_UrgentParley_DebugFailed>
+
+</LanguageData>

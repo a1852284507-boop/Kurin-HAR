@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <!--
+    ========================================================================
+    Assisting Raiding Camp Build
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    Triggered by IncidentDef Kurin_Incident_RaidingCamp (GiveQuest).
+    Spawns a globally unique special world object (Kurin_RaidingCamp) near
+    the player's surface colony when accepted, using vanilla Camp campfire
+    textures. Builds automatically in 3 days (configurable below) to level 1.
+    ========================================================================
+  -->
+
+  <QuestScriptDef>
+    <defName>Kurin_Quest_RaidingCamp</defName>
+    <isRootSpecial>true</isRootSpecial>
+    <autoAccept>false</autoAccept>
+    <expireDaysRange>1~3</expireDaysRange>
+    <rootSelectionWeight>0</rootSelectionWeight>
+    <layerWhitelist>
+      <li>Surface</li>
+    </layerWhitelist>
+
+    <questNameRules>
+      <rulesStrings>
+        <li>questName->Assisting Raiding Camp Build</li>
+      </rulesStrings>
+    </questNameRules>
+
+    <questDescriptionRules>
+      <rulesStrings>
+        <li>questDescription->The [battleFoxes_name]' warlords intend to build a raiding outpost near [map_definite]. In exchange for protection from your colonists, the [battleFoxes_name] will send tribute to [map_definite] after every successful raid they conduct.\n\nHowever, the [battleFoxes_name] expect you to contribute defenders and resources if their camp is raided.</li>
+      </rulesStrings>
+    </questDescriptionRules>
+
+    <root Class="Kurin.QuestNode_Root_RaidingCamp" />
+  </QuestScriptDef>
+
+  <!--
+    ========================================================================
+    Raiding Camp Relocation
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    Automatically offered within 1 day when the player moves outside the
+    existing raiding camp's maxDistanceFromColony range. Preserves camp
+    level and completes relocation in relocateDays (default 1.5 days).
+    ========================================================================
+  -->
+
+  <QuestScriptDef>
+    <defName>Kurin_Quest_RaidingCampRelocate</defName>
+    <isRootSpecial>true</isRootSpecial>
+    <autoAccept>false</autoAccept>
+    <expireDaysRange>2~3</expireDaysRange>
+    <rootSelectionWeight>0</rootSelectionWeight>
+    <layerWhitelist>
+      <li>Surface</li>
+    </layerWhitelist>
+
+    <questNameRules>
+      <rulesStrings>
+        <li>questName->Raiding Camp Relocation</li>
+      </rulesStrings>
+    </questNameRules>
+
+    <questDescriptionRules>
+      <rulesStrings>
+        <li>questDescription->[map_definite] is now too far from the [battleFoxes_name]' raiding outpost (Lv. [campLevel]). The warlords are proposing to dismantle and relocate the outpost closer to [map_definite].\n\nRelocation will take [relocateDays] days, and the outpost will retain its current level once re-established.</li>
+      </rulesStrings>
+    </questDescriptionRules>
+
+    <root Class="Kurin.QuestNode_Root_RaidingCampRelocate" />
+  </QuestScriptDef>
+
+  <!--
+    ========================================================================
+    Raiding Camp Facility Upgrade
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    Randomly offered every 3~5 days while the camp is active and no other
+    upgrade quest is pending/ongoing. Once accepted, delivery has no time limit.
+    ========================================================================
+  -->
+
+  <QuestScriptDef>
+    <defName>Kurin_Quest_RaidingCampUpgrade</defName>
+    <isRootSpecial>true</isRootSpecial>
+    <autoAccept>false</autoAccept>
+    <expireDaysRange>3~5</expireDaysRange>
+    <rootSelectionWeight>0</rootSelectionWeight>
+    <layerWhitelist>
+      <li>Surface</li>
+    </layerWhitelist>
+
+    <!--AI translation,might need to clarify-->
+    <questNameRules>
+      <rulesStrings>
+        <li>questName->Raiding Camp Upgrade: [upgradeLabel]</li>
+      </rulesStrings>
+    </questNameRules>
+
+    <!--AI translation,might need to clarify-->
+    <questDescriptionRules>
+      <rulesStrings>
+        <li>questDescription->The leader of the [battleFoxes_name]' raiding camp has contacted you. They would like your assistance in completing [upgradeLabel]. Once completed, [upgradeEffect]. To complete this project, bring [materialList] to [campLabel].</li>
+      </rulesStrings>
+    </questDescriptionRules>
+
+    <root Class="Kurin.QuestNode_Root_RaidingCampUpgrade" />
+  </QuestScriptDef>
+
+  <IncidentDef>
+    <defName>Kurin_Incident_RaidingCamp</defName>
+    <label>Assisting Raiding Camp Build</label>
+    <category>GiveQuest</category>
+    <targetTags>
+      <li>World</li>
+    </targetTags>
+    <workerClass>Kurin.IncidentWorker_KurinRaidingCamp</workerClass>
+    <questScriptDef>Kurin_Quest_RaidingCamp</questScriptDef>
+    <baseChance>0.5</baseChance>
+    <minRefireDays>15</minRefireDays>
+    <minPopulation>1</minPopulation>
+  </IncidentDef>
+
+  <WorldObjectDef ParentName="StaticWorldObjectBase">
+    <defName>Kurin_RaidingCamp</defName>
+    <label>raiding camp</label>
+    <description>A raiding outpost established by the Battle Foxes near your colony.</description>
+    <worldObjectClass>Kurin.WorldObject_RaidingCamp</worldObjectClass>
+    <texture>World/WorldObjects/Camp</texture>
+    <expandingIcon>true</expandingIcon>
+    <expandingIconTexture>World/WorldObjects/Expanding/Camp</expandingIconTexture>
+    <expandingIconPriority>80</expandingIconPriority>
+    <expandMore>true</expandMore>
+    <canHaveMap>false</canHaveMap>
+    <modExtensions>
+      <li Class="Kurin.RaidingCampConfig">
+        <!-- 1级自动建造耗时（天） -->
+        <buildDays>3</buildDays>
+        <!-- 搬迁耗时（天），搬迁保留当前等级 -->
+        <relocateDays>1.5</relocateDays>
+        <!-- 劫掠贡品触发周期（天） -->
+        <tributeIntervalDays>15</tributeIntervalDays>
+        <!-- 贡品基础财富系数：最终估值 = 殖民地财富 × 等级修正 × 好感修正 × baseWealthFactor -->
+        <baseWealthFactor>0.02</baseWealthFactor>
+        <!-- 单次贡品估值下限 / 上限（白银） -->
+        <minTributeValue>300</minTributeValue>
+        <maxTributeValue>8000</maxTributeValue>
+        <!-- 营地允许距离玩家地表殖民地的最大格数，超出后1天内刷出搬迁任务 -->
+        <maxDistanceFromColony>12</maxDistanceFromColony>
+        <!-- 超出范围后触发搬迁任务的延迟范围（天） -->
+        <relocatePromptDelayDays>0.25~0.95</relocatePromptDelayDays>
+        <!-- 搬迁任务过期/未接受后的再次提醒冷却（天） -->
+        <relocateReofferCooldownDays>3</relocateReofferCooldownDays>
+        <!-- 原版外来者、部落与帝国三类阵营合计的优先劫掠概率（0~1） -->
+        <vanillaPriorityChance>0.5</vanillaPriorityChance>
+        <!-- 升级任务自动刷新间隔（天），同一时间只刷出一种设施 -->
+        <upgradeOfferIntervalDays>3~5</upgradeOfferIntervalDays>
+        <!-- 劫掠间隔加算缩减后的最低倍率下限 -->
+        <minTributeIntervalFactor>0.25</minTributeIntervalFactor>
+        <!-- 通讯台请求迫击炮支援消耗的好感度（0 表示不消耗） -->
+        <mortarSupportGoodwillCost>0</mortarSupportGoodwillCost>
+        <!-- 通讯台迫击炮支援冷却时间（天） -->
+        <mortarSupportCooldownDays>1.2</mortarSupportCooldownDays>
+        <!-- 通讯台迫击炮支援单次发射炮弹数 -->
+        <mortarSupportShellCount>6</mortarSupportShellCount>
+        <!-- 通讯台迫击炮落点散布半径（格） -->
+        <mortarSupportScatterRadius>2.5</mortarSupportScatterRadius>
+        <!-- 通讯台雇佣战争之狐单价系数（袭击点数 × 此系数 = 白银价格） -->
+        <mercenarySilverPerCombatPower>10</mercenarySilverPerCombatPower>
+        <!-- 营地商店补货周期（天） -->
+        <campTraderRestockDays>30</campTraderRestockDays>
+        <!-- 据点等级修正曲线（x=等级, y=倍率） -->
+        <levelMultipliers>
+          <points>
+            <li>(1, 1.0)</li>
+            <li>(2, 1.35)</li>
+            <li>(3, 1.75)</li>
+          </points>
+        </levelMultipliers>
+        <!-- 战争之狐好感度修正曲线（x=好感度, y=倍率） -->
+        <goodwillMultipliers>
+          <points>
+            <li>(0, 0.7)</li>
+            <li>(50, 1.0)</li>
+            <li>(100, 1.3)</li>
+          </points>
+        </goodwillMultipliers>
+      </li>
+    </modExtensions>
+  </WorldObjectDef>
+
+</Defs>

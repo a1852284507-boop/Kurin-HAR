@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Kurin_RaidingCamp_BuiltLabel>劫掠营地已建成</Kurin_RaidingCamp_BuiltLabel>
+  <Kurin_RaidingCamp_BuiltText>{0}已在你的殖民地附近完成劫掠营地（等级 {1}）的建造。此后她们大约每 {2} 天会为你空投一次劫掠所得的贡品。</Kurin_RaidingCamp_BuiltText>
+
+  <Kurin_RaidingCamp_HostileCancelLabel>劫掠营地已废弃</Kurin_RaidingCamp_HostileCancelLabel>
+  <Kurin_RaidingCamp_HostileCancelText>由于你与{0}转为敌对关系，她们放弃了在你殖民地附近正在建造的劫掠营地。</Kurin_RaidingCamp_HostileCancelText>
+
+  <Kurin_RaidingCamp_RelocateStartedLabel>劫掠营地正在搬迁</Kurin_RaidingCamp_RelocateStartedLabel>
+  <Kurin_RaidingCamp_RelocateStartedText>{0}已开始将劫掠营地（等级 {1}）迁移至你的殖民地附近，预计 {2} 天后重新投入运作。</Kurin_RaidingCamp_RelocateStartedText>
+
+  <Kurin_RaidingCamp_RelocateDoneLabel>劫掠营地搬迁完成</Kurin_RaidingCamp_RelocateDoneLabel>
+  <Kurin_RaidingCamp_RelocateDoneText>{0}已完成劫掠营地（等级 {1}）的搬迁，此前等级已保留。此后大约每 {2} 天会重新开始为你空投劫掠贡品。</Kurin_RaidingCamp_RelocateDoneText>
+
+  <Kurin_RaidingCamp_TributeLabel>劫掠营地贡品</Kurin_RaidingCamp_TributeLabel>
+  <Kurin_RaidingCamp_TributeText>{0}驻扎在劫掠营地（等级 {1}）的掠夺者们刚刚成功劫掠了一支来自{3}的「{2}」。\n\n按照约定，她们已通过空投舱将属于你的那一份战利品（估值约 {4} 白银）送达殖民地附近。</Kurin_RaidingCamp_TributeText>
+
+  <Kurin_RaidingCamp_InspectConstructing>状态：建造中（预计 {0} 后建成 1 级据点）</Kurin_RaidingCamp_InspectConstructing>
+  <Kurin_RaidingCamp_InspectRelocating>状态：搬迁中（保留等级 {0}，预计 {1} 后完成）</Kurin_RaidingCamp_InspectRelocating>
+  <Kurin_RaidingCamp_InspectLevel>据点等级：{0}</Kurin_RaidingCamp_InspectLevel>
+  <Kurin_RaidingCamp_InspectPausedHostile>状态：已暂停（派系敌对）</Kurin_RaidingCamp_InspectPausedHostile>
+  <Kurin_RaidingCamp_InspectOutOfRange>超出范围（当前 {0} 格 / 上限 {1} 格）— 等待搬迁</Kurin_RaidingCamp_InspectOutOfRange>
+  <Kurin_RaidingCamp_InspectNextTribute>下次劫掠贡品：{0}</Kurin_RaidingCamp_InspectNextTribute>
+
+  <Kurin_ModSettings_Category>Kurin HAR Edition（魅狐）</Kurin_ModSettings_Category>
+  <Kurin_ModSettings_RaidingCampHeader>劫掠营地目标设置</Kurin_ModSettings_RaidingCampHeader>
+  <Kurin_ModSettings_AllowNonVanilla>允许劫掠非原版阵营</Kurin_ModSettings_AllowNonVanilla>
+  <Kurin_ModSettings_AllowNonVanillaDesc>开启后，战争之狐劫掠营地可以从非原版（模组）阵营中抽取劫掠目标。存在其他符合条件的阵营时，原版外来者、部落与帝国三类阵营合计默认占据 50% 的优先概率（可在 XML 中配置）。</Kurin_ModSettings_AllowNonVanillaDesc>
+  <Kurin_ModSettings_AllowPlayerFriendly>允许劫掠玩家友好/非敌对阵营</Kurin_ModSettings_AllowPlayerFriendly>
+  <Kurin_ModSettings_AllowPlayerFriendlyDesc>开启后，战争之狐劫掠营地可以从对玩家中立或同盟的阵营中抽取劫掠目标。</Kurin_ModSettings_AllowPlayerFriendlyDesc>
+
+  <!-- 营地升级需求与交付 -->
+  <Kurin_RaidingCamp_ReqStuffCount>{0}x {1}</Kurin_RaidingCamp_ReqStuffCount>
+  <Kurin_RaidingCamp_ReqFoodNutrition>{0} 营养单位食物</Kurin_RaidingCamp_ReqFoodNutrition>
+  <Kurin_RaidingCamp_ReqWeaponValue>总价值 {0} 白银的武器</Kurin_RaidingCamp_ReqWeaponValue>
+
+  <Kurin_RaidingCamp_DeliverUpgrade>交付升级物资：{0}</Kurin_RaidingCamp_DeliverUpgrade>
+  <Kurin_RaidingCamp_DeliverUpgradeDesc>向劫掠营地交付「{0}」所需物资：{1}（优先扣除价值较低的背包物品，不会扣除殖民者已装备的武器）。</Kurin_RaidingCamp_DeliverUpgradeDesc>
+  <Kurin_RaidingCamp_DeliverInsufficient>缺少所需物资：{0}</Kurin_RaidingCamp_DeliverInsufficient>
+  <Kurin_RaidingCamp_DeliverUpgradeConfirm>确定要交付以下物资以完成「{0}」吗？\n\n{1}</Kurin_RaidingCamp_DeliverUpgradeConfirm>
+
+  <Kurin_RaidingCamp_UpgradeDoneLabel>营地升级完成：{0}</Kurin_RaidingCamp_UpgradeDoneLabel>
+  <Kurin_RaidingCamp_UpgradeDoneText>{0}的劫掠营地已完成「{1}」。\n\n效果：{2}。</Kurin_RaidingCamp_UpgradeDoneText>
+  <Kurin_RaidingCamp_LevelUpLabel>劫掠营地晋升至等级 {0}</Kurin_RaidingCamp_LevelUpLabel>
+  <Kurin_RaidingCamp_LevelUpText>{0}的劫掠营地已完成「{1}」（{2}），所有等级 {3} 设施已建成！\n\n劫掠营地已晋升至等级 {4}，新的升级项目将会陆续开放。</Kurin_RaidingCamp_LevelUpText>
+
+  <Kurin_RaidingCamp_InspectUpgradesDone>已完成升级：{0}</Kurin_RaidingCamp_InspectUpgradesDone>
+  <Kurin_RaidingCamp_InspectActiveUpgrade>当前升级协助：{0}（需交付：{1}）</Kurin_RaidingCamp_InspectActiveUpgrade>
+
+  <Kurin_RaidingCamp_ViewUpgrades>查看已升级项目</Kurin_RaidingCamp_ViewUpgrades>
+  <Kurin_RaidingCamp_ViewUpgradesDesc>查看该劫掠营地当前已完成的所有升级项目及其具体作用。</Kurin_RaidingCamp_ViewUpgradesDesc>
+  <Kurin_RaidingCamp_ViewUpgradesTitle>{0} - 已升级项目（等级 {1}）</Kurin_RaidingCamp_ViewUpgradesTitle>
+  <Kurin_RaidingCamp_ViewUpgradesHeader>当前已完成 {0} 项升级：</Kurin_RaidingCamp_ViewUpgradesHeader>
+  <Kurin_RaidingCamp_ViewUpgradesEntry>{0}：{1}</Kurin_RaidingCamp_ViewUpgradesEntry>
+  <Kurin_RaidingCamp_ViewUpgradesEmpty>当前尚未完成任何营地升级项目。</Kurin_RaidingCamp_ViewUpgradesEmpty>
+
+  <!-- 通讯台迫击炮支援与雇佣 -->
+  <Kurin_RaidingCamp_CommsMortar>请求迫击炮支援</Kurin_RaidingCamp_CommsMortar>
+  <Kurin_RaidingCamp_CommsMortarCost>请求迫击炮支援（消耗 {0} 好感）</Kurin_RaidingCamp_CommsMortarCost>
+  <Kurin_RaidingCamp_CommsMortarNoThreat>当前地图没有敌对威胁</Kurin_RaidingCamp_CommsMortarNoThreat>
+  <Kurin_RaidingCamp_CommsMortarLowGoodwill>需要至少 {0} 点好感度</Kurin_RaidingCamp_CommsMortarLowGoodwill>
+  <Kurin_RaidingCamp_MortarIncoming>{0}的迫击炮阵地已自动锁定敌方目标，炮火支援即将落达！</Kurin_RaidingCamp_MortarIncoming>
+
+  <Kurin_RaidingCamp_CommsHireMercenary>雇佣一名战争之狐</Kurin_RaidingCamp_CommsHireMercenary>
+  <Kurin_RaidingCamp_CommsHireDesc>你想从{0}的劫掠营地雇佣哪一类战士？费用支付后她将立刻空投抵达并直接加入你的殖民地。</Kurin_RaidingCamp_CommsHireDesc>
+  <Kurin_RaidingCamp_CommsHireEntry>{0}（{1} 白银）</Kurin_RaidingCamp_CommsHireEntry>
+  <Kurin_RaidingCamp_CommsHireConfirm>{0}已接受你的雇佣请求，一名{1}（{2} 白银）已立刻出发并加入你的殖民地！</Kurin_RaidingCamp_CommsHireConfirm>
+  <Kurin_RaidingCamp_MercenaryHiredLabel>雇佣兵已加入</Kurin_RaidingCamp_MercenaryHiredLabel>
+  <Kurin_RaidingCamp_MercenaryHiredText>你花费 {2} 白银向{0}雇佣了一名{1}，她已直接加入你的殖民地并立刻空投抵达。</Kurin_RaidingCamp_MercenaryHiredText>
+
+</LanguageData>

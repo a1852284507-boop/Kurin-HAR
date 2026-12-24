@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Kurin_RaidInvitation_LootTitle>劫掠邀请</Kurin_RaidInvitation_LootTitle>
+  <Kurin_RaidInvitation_LootMessage>{0}的魅狐们正在等待你清点战利品，留下的战利品越多，增加的好感度就越多，你应当至少留下{1}白银的物资，否则，她们会感到不满。</Kurin_RaidInvitation_LootMessage>
+  <Kurin_RaidInvitation_SettleLabel>留下的战利品</Kurin_RaidInvitation_SettleLabel>
+  <Kurin_RaidInvitation_SettleText>{0}的魅狐们清点了你留下的战利品，价值 {1} 银。她们将这视作一份礼物，对你的好感提升了 {2}。</Kurin_RaidInvitation_SettleText>
+  <Kurin_RaidInvitation_NoLootText>你没有给{0}留下任何东西。她们向你点了点头，好感度没有变化。</Kurin_RaidInvitation_NoLootText>
+  <Kurin_RaidInvitation_LowLootWarning>你目前留下了{0}银价值的战利品，{2}希望你至少留下{1}银的战利品，如果你坚持如此，将会降低双方的关系。</Kurin_RaidInvitation_LowLootWarning>
+  <Kurin_RaidInvitation_TooLittleLootLabel>战利品太少</Kurin_RaidInvitation_TooLittleLootLabel>
+  <Kurin_RaidInvitation_TooLittleLootText>{0}的魅狐们清点了你留下的战利品，价值 {1} 银，低于她们期望的 {2} 银。她们感到不满，对你的好感变化 {3}。</Kurin_RaidInvitation_TooLittleLootText>
+  <Kurin_RaidInvitation_BattleNotOver>战斗尚未结束，不能重组远行队离开这里。</Kurin_RaidInvitation_BattleNotOver>
+
+</LanguageData>

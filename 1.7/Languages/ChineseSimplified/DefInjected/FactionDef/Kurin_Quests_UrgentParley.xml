@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+
+  <!-- EN: Battle Foxes -->
+  <Kurin_Faction_Parley.label>战争之狐</Kurin_Faction_Parley.label>
+  <!-- EN: Battle Foxes -->
+  <Kurin_Faction_Parley.fixedName>战争之狐</Kurin_Faction_Parley.fixedName>
+  <!-- EN: Kurins who see combat as the only way of protecting their people. -->
+  <Kurin_Faction_Parley.description>这些魅狐坚信，唯有战争才是保护同胞的唯一途径。</Kurin_Faction_Parley.description>
+  <!-- EN: Warlord -->
+  <Kurin_Faction_Parley.leaderTitle>军阀</Kurin_Faction_Parley.leaderTitle>
+  <!-- EN: kurin -->
+  <Kurin_Faction_Parley.pawnSingular>魅狐</Kurin_Faction_Parley.pawnSingular>
+  <!-- EN: kurins -->
+  <Kurin_Faction_Parley.pawnsPlural>魅狐</Kurin_Faction_Parley.pawnsPlural>
+
+</LanguageData>

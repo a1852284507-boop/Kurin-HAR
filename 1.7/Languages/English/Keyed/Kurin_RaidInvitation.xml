@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Kurin_RaidInvitation_LootTitle>Raid Invitation</Kurin_RaidInvitation_LootTitle>
+  <!--AI translation,might need to clearify-->
+  <Kurin_RaidInvitation_LootMessage>The kurins of the {0} are waiting for you to sort through the spoils. The more loot you leave behind, the more goodwill you will gain. You should leave behind at least {1} silver worth of goods, or they will be displeased.</Kurin_RaidInvitation_LootMessage>
+  <!--AI translation,might need to clearify-->
+  <Kurin_RaidInvitation_SettleLabel>Spoils Left Behind</Kurin_RaidInvitation_SettleLabel>
+  <!--AI translation,might need to clearify-->
+  <Kurin_RaidInvitation_SettleText>The {0} have counted the spoils you left behind, worth {1} silver. They treat it as a gift, and your goodwill with them has increased by {2}.</Kurin_RaidInvitation_SettleText>
+  <!--AI translation,might need to clearify-->
+  <Kurin_RaidInvitation_NoLootText>You left nothing behind for the {0}. They nod to you, and your goodwill with them is unchanged.</Kurin_RaidInvitation_NoLootText>
+  <!--AI translation,might need to clearify-->
+  <Kurin_RaidInvitation_LowLootWarning>You currently have {0} silver worth of spoils left behind. The {2} expect you to leave at least {1} silver worth of spoils. If you insist on leaving like this, your relations will worsen.</Kurin_RaidInvitation_LowLootWarning>
+  <!--AI translation,might need to clearify-->
+  <Kurin_RaidInvitation_TooLittleLootLabel>Too Little Loot</Kurin_RaidInvitation_TooLittleLootLabel>
+  <!--AI translation,might need to clearify-->
+  <Kurin_RaidInvitation_TooLittleLootText>The kurins of the {0} have counted the spoils you left behind, worth {1} silver, which is less than the {2} silver they expected. They are displeased, and your goodwill with them has changed by {3}.</Kurin_RaidInvitation_TooLittleLootText>
+
+  <!--AI translation,might need to clearify-->
+  <Kurin_RaidInvitation_BattleNotOver>The battle is not over yet. You cannot reform the caravan to leave this place.</Kurin_RaidInvitation_BattleNotOver>
+
+</LanguageData>
